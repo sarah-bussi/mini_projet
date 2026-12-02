@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T19:43:49Z",
+  "updatedAt": "2026-12-02T03:33:38Z",
   "errors": [
     {
-      "source": "HAL",
-      "error": "<urlopen error timed out>"
+      "source": "arXiv",
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "items": [
@@ -73,6 +73,29 @@
       "summary": "Within the context of the European Single Market, this paper aims to provide an exploratory review of the applications of artificial intelligence and their socio-economic and environmental impact-whether proven or anticipated-outlining a sector-by-sector assessment of this type of digital innovation within the French agri-food system. In particular, this paper seeks to identify the impact of digital applications based on artificial intelligence systems as drivers of productivity growth in key sectors of agri-food systems and trade. The role of artificial intelligence in reducing the negative environmental externalities of agri-food supply cha"
     },
     {
+      "title": "A Methodology to Measure Gender Bias in LLM Emotion Recognition from Enriched Multimodal Transcripts",
+      "url": "https://hal.science/hal-05889102v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2027-02-23T00:00:00Z",
+      "domains": [
+        "Robotique sociale & HRI",
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Large Language Models",
+        "Emotion Recognition",
+        "Affective Computing",
+        "Bias",
+        "Fairness",
+        "EU AI Act",
+        "Synthetic Data",
+        "Personas",
+        "Multimodal Transcripts"
+      ],
+      "summary": "Virtual agents, social robots and assistants are increasingly built on large language models (LLMs). In settings such as companionship, tutoring or customer service, such an agent adapts its behaviour to the emotions of the person it interacts with. LLMs are also used to generate the emotional behaviour of these agents. In both tasks, an LLM may treat the same behaviour differently depending on who it thinks the person is. This paper proposes a methodology, SAME, to measure this bias in recognition and in generation. It starts from an acted emotion corpus annotated by human observers. Each clip is described by an enriched multimodal transcrip"
+    },
+    {
       "title": "Quantifying locomotor instability in healthy adults: Insights from treadmill-induced slips and trips using a dynamic criterion",
       "url": "https://hal.science/hal-05800022v1",
       "source": "HAL",
@@ -106,6 +129,25 @@
         "Intelligence Artificielle"
       ],
       "summary": "L’intelligence artificielle promet d’aider à repérer des maladies et à assister les praticiens dans la prise de décisions médicales. Mais que change-t-elle réellement dans le travail des soignants ? À partir des recherches récentes en sociologie de la santé et d’un travail de thèse en cours, cette présentation propose de regarder au-delà des promesses et des craintes, pour comprendre comment les médecins utilisent l’IA dans leurs pratiques quotidiennes. A la lumière des études, nous verrons que l’IA, plutôt que de remplacer le travail soignant, le déplace à d’autres tâches, et transforme la manière dont les professionnels observent, vérifient"
+    },
+    {
+      "title": "Les frontières mouvantes du commun",
+      "url": "https://sciencespo.hal.science/hal-05889584v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2027-01-06T00:00:00Z",
+      "domains": [
+        "Handicap & société"
+      ],
+      "keywords": [
+        "Discriminations",
+        "Droits des animaux",
+        "Droits de la nature",
+        "Frontières du politique",
+        "Egalité",
+        "Démocratie"
+      ],
+      "summary": "Au XXe siècle, dans les démocraties libérales, dont la France, le périmètre d’application du principe d’égalité a été étendu, à l’intérieur des États-nations, à certains groupes historiquement exclus du contrat social. Après l’inclusion des femmes, des minorités sexuelles, des personnes racisées, des personnes en situation de handicap et/ou de vulnérabilité économique et sociale, la question posée est aujourd’hui celle de la reconnaissance des droits de la nature et des animaux. C’est dans un contexte paradoxal, entre avancées et résistances, que les frontières de la démocratie se posent, à l’entrecroisement de « qui » et de « ce qui » est re"
     },
     {
       "title": "Revisiting the anatomy of the retroperitoneum and renal fascia. Aspects applied to radiology, laparoscopic and robotic surgery - a narrative review.",
@@ -1125,6 +1167,24 @@
       "summary": "The rapid growth of computational demands and data generation, particularly in the artificial intelligence (AI) era, has intensified the search for more efficient computing and data storage technologies beyond conventional semiconductor devices, which are increasingly approaching their scaling limits. For this purpose, novel materials, device architectures, and integration approaches are being explored. Among these, memristive devices have emerged as a promising scalable and low-power alternative to conventional memory technologies. Within this context, two-dimensional materials (2DMs) have attracted significant interest due to their atomical"
     },
     {
+      "title": "Visual Instruction Tuning Aligns Modalities through Abstraction",
+      "url": "https://hal.science/hal-05886703v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-06T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Mechanistic Interpretability",
+        "Representation Learning",
+        "Semantic Abstraction",
+        "Multimodal Integration",
+        "Vision-Language Models"
+      ],
+      "summary": "Visual instruction tuning effectively adapts a pre-trained Large Language Model (LLM) to process image information alongside text. Yet it remains unclear how visual features are embedded within the layer-wise hierarchy of abstractions in the LLM backbone. Across a diverse set of vision-language architectures, we show that instruction tuning primarily serves as a bridge, embedding visual features directly into the intermediate semantic layers of the LLM, bypassing the early layers de- voted to unimodal processing. With probing analyses and causal interventions, we show that these intermediate layers constitute the semantic core of vision-langu"
+    },
+    {
       "title": "Low-Power Transformer Accelerators for Efficient Edge AI in 18nm FD-SOI CMOS",
       "url": "https://hal.science/tel-05885175v1",
       "source": "HAL",
@@ -1146,6 +1206,70 @@
         "Transformers"
       ],
       "summary": "The implementation of artificial intelligence (AI) applications in edge devices demands efficient, low-latency, and power-conscious computing solutions. Transformers, a powerful deep learning architecture originally developed for natural language processing, have demonstrated remarkable versatility and accuracy across various AI domains. However, their substantial computational and memory requirements pose significant challenges for deployment on resource-constrained edge hardware. This thesis explores the design, optimization, and implementation of Transformer models, architected around Flash Attention Mechanism, directly on chip to enable A"
+    },
+    {
+      "title": "Quand l’IA sait faire, que faut-il encore apprendre à faire soi-même ?",
+      "url": "https://hal.science/hal-05887408v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-03T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Délégation cognitive",
+        "Philosophie de la technique",
+        "Pharmakon",
+        "Apprentissage",
+        "Évaluation reconstructive",
+        "Réversibilité épistémique",
+        "Métamorphose",
+        "Nietzsche",
+        "Automatisation",
+        "Intelligence artificielle générative"
+      ],
+      "summary": "L’intelligence artificielle générative introduit une dissociation inédite, à l’échelle des pratiques éducatives, entre la qualité d’un résultat et la transformation du sujet qui le produit. Une réponse peut être convaincante alors même que l’apprenant n’a ni éprouvé le problème, ni construit les critères permettant de juger la solution. Nous défendons une thèse : l’aliénation pédagogique de l’IA ne réside pas dans la délégation en soi, mais dans la suppression prématurée d’opérations et de rencontres dont dépend l’évolution intellectuelle. L’article propose six propositions théoriques, un modèle du seuil pharmacologique de délégation et une c"
+    },
+    {
+      "title": "L'intelligence artificielle comme cible de l'infraction",
+      "url": "https://shs.hal.science/halshs-05889556v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-03T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Cible",
+        "Infraction",
+        "Intelligence artificielle",
+        "Nouvelle technologie",
+        "Informatique"
+      ],
+      "summary": ""
+    },
+    {
+      "title": "Surexposées, sous-reconnues : les îles de Méditerranée face aux futurs des inégalités",
+      "url": "https://hal.science/hal-05889900v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-02T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Corsica",
+        "Mediterranean",
+        "Futures studies",
+        "Minority languages",
+        "Tourism",
+        "Recognition",
+        "Mediterranean islands",
+        "Insularity",
+        "Inequalities",
+        "Resonance"
+      ],
+      "summary": "Cette communication interroge la place des îles de Méditerranée dans les futurs des inégalités. Jamais isolées mais désormais surexposées (aux regards du Nord, aux flux touristiques et immobiliers, au réchauffement climatique), les îles relèvent d'un modèle de développement fondé sur l'attractivité qui produit à la fois croissance et pauvreté. À partir du cas corse, mis en regard de la Sardaigne, de la Sicile et des Baléares, elle montre que les îles concentrent des inégalités de revenu, de logement, d'accès aux soins et d'accès aux plans d'investissement, et qu'elles demeurent sous-reconnues dans leurs langues, leurs cultures et leurs savoir"
     },
     {
       "title": "A reference architecture for an orchestrated collaborative MLOps: A ground-up design from literature combining human and LLM expertise",
@@ -1254,6 +1378,40 @@
         "Humidité Relative"
       ],
       "summary": "REINFFORCE II : REseau INFrastructure de recherche pour le suivi et l'adaptation des FORêts au Changement climatiquE 2. REINFFORCE II est une initiative européenne visant à adapter les forêts de l'espace atlantique au changement climatique. Le changement climatique, avec ses sécheresses, ses incendies et ses tempêtes de vent, menace la ressource clé de la région atlantique que sont les forêts à croissance rapide et la biodiversité qui leur est associée. Les décideurs politiques et les forestiers s'inquiètent de la gestion des forêts actuelles et de la plantation des espèces adaptées au changement climatique. REINFFORCE II fournira des solutio"
+    },
+    {
+      "title": "IA hybride et données environnementales : état des lieux des travaux francophones et pistes pour la communauté",
+      "url": "https://hal.science/hal-05887551v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-11-30T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Hybrid AI",
+        "Neurosymbolic",
+        "Ontology",
+        "IA hybride",
+        "Neurosymbolique",
+        "Ontologie",
+        "Environnement",
+        "Prospective",
+        "MaDICS"
+      ],
+      "summary": "L'action DAE du GdR MaDICS étudie la place de l'intelligence artificielle hybride, qui couple apprentissage et connaissances formalisées, dans la recherche francophone exploitant des données environnementales. À partir d'un corpus de 37 travaux (15 neurosymboliques et 22 numérico-symboliques), constitué par requêtes, snowballing et étude des acteurs, puis analysé avec une grille commune, nous dressons deux principaux constats. Deux générations d'hybridation se succèdent : une phase dominée par l'apprentissage de règles jusqu'en 2024, puis, en 2025 et 2026, une nouvelle ère de couplage entre grands modèles de langage et graphes de connaissance"
+    },
+    {
+      "title": "Metz : la Semaine de sensibilisation au handicap s’ouvre au grand public",
+      "url": "https://hal.univ-lorraine.fr/hal-05887993v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-11-30T00:00:00Z",
+      "domains": [
+        "Handicap & société"
+      ],
+      "keywords": [],
+      "summary": ""
     },
     {
       "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
@@ -2395,6 +2553,29 @@
       "summary": "Mixture-of-Transformers (MoT) robot policies typically maintain dense expert connectivity across network depth, yet it remains unclear how much of this connectivity is actually necessary for downstream adaptation. We conduct a systematic empirical study of expert connectivity redundancy by sparsifying pretrained MoT policies during fine-tuning across multiple architectures and robot manipulation benchmarks. We find that substantial portions of dense expert connectivity can be removed while largely preserving downstream performance, and that different sparse masks with matched budgets achieve similar results, suggesting that no particular subs"
     },
     {
+      "title": "Approche et Modélisation des Chaînes de Spins Élasto-Dipolaires Auto-Assemblées : Du Transistor Spintronique Mécano-Quantique aux Micro-Circuits Neuromorphiques Intelligents",
+      "url": "https://hal.science/hal-05883917v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-11-27T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Self-healing magnetic nanocomposites",
+        "Hebbian synaptic plasticity",
+        "In-materio neuromorphic computing",
+        "Physical Artificial Intelligence Physical AI",
+        "Magnonic logic gates",
+        "Spin–lattice coupling",
+        "Mechano-quantum spintronic transistor MQST",
+        "Elasto-dipolar spin chains",
+        "Self-healing magnetic nanocomposites",
+        "Chaînes de spins élasto-dipolaires Transistor spintronique mécano-quantique MQST Couplage spin-réseau Portes logiques magnoniques Intelligence Artificielle Physique Physical AI Calcul neuromorphique in-materio Plasticité synaptique hébienne Nanocomposites magnétiques auto-cicatrisants Elasto-dipolar spin chains Mechano-quantum spintronic transistor MQST Spin-lattice coupling Magnonic logic gates Physical Artificial Intelligence Physical AI In-materio neuromorphic computing Hebbian synaptic plasticity Self-healing magnetic nanocomposites"
+      ],
+      "summary": "Pour dépasser les limites thermiques du silicium et le goulot d'étranglement de von Neumann [1], je présente un cadre théorique original unifiant la modélisation des chaînes unidimensionnelles de micro-corps quantiques polarisés magnétiquement (dipôles Nord-Sud) capables de s'auto-assembler mécaniquement tout en s'échangeant des excitations sous forme d'ondes cohérentes. Alors que la littérature traite séparément l'auto-assemblage colloïdal, la spintronique tunnel et la logique magnonique gravée, ma contribution réside dans la formulation d'un Hamiltonien hybride couplé spin-réseau intégrant l'échange dipolaire en 1/r³ à une élasticité souple"
+    },
+    {
       "title": "Le handicap en France: Des politiques publiques en transformation",
       "url": "https://sciencespo.hal.science/hal-05869439v1",
       "source": "HAL",
@@ -2422,6 +2603,34 @@
       ],
       "keywords": [],
       "summary": ""
+    },
+    {
+      "title": "Étude de la qualité de l'eau sur la communauté de communes de Sumène- Artense, alliant les approches biomarqueurs, bioessais et l’intelligence artificielle",
+      "url": "https://hal.science/hal-05825561v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-11-26T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Intelligence aritificielle",
+        "Qualité de l'eau",
+        "Protéine P-gp"
+      ],
+      "summary": "La qualité des ressources en eau représente un enjeu majeur, car elle est impactée principalement par les activités industrielles, le changement climatique et des stratégies de gestion inadaptées. C’est dans ce contexte que les travaux menés en collaboration entre la Communauté de communes de Sumène-Artense (CCSA) et l’Université Clermont Auvergne, avaient proposé de combiner des approches basées sur les biomarqueurs, les bio-essais et l’intelligence artificielle afin de développer des méthodologies innovantes et explicables pour l’évaluation de la qualité de l’eau. Deux méthodes biologiques ont été explorées : Quantification de la protéine P"
+    },
+    {
+      "title": "Le projet ONTOLISST : utilisation du traitement automatique du langage naturel pour l'attribution automatisée de concepts aux données de recherche en sciences humaines et sociales",
+      "url": "https://hal.science/hal-05886162v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-11-26T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Cette présentation a été donnée à l’Institut national d’études démographiques (Ined), à Paris, le 26 novembre 2026, à l’occasion d’une journée d’étude consacrée aux usages de l’intelligence artificielle dans les sciences humaines et sociales. Elle met en lumière les principaux résultats du projet européen ONTOLISST, consacré au développement de méthodes et d’outils visant à faciliter l’attribution automatisée de thématiques aux données de recherche en sciences humaines et sociales."
     },
     {
       "title": "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
@@ -5132,227 +5341,6 @@
       ],
       "keywords": [],
       "summary": "Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence. Current test-time methods pursue this goal on unlabeled questions, primarily relying on self-consistency: they generate independent solutions and use majority voting to select an answer or construct training targets. This leaves earlier reasoning unused at inference and can reinforce an incorrect majority during training. Humans instead build on earlier attempts to preserve useful reasoning, correct mistakes and improve their problem-solving strategies. Following this principle, we propos"
-    },
-    {
-      "title": "Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation",
-      "url": "http://arxiv.org/abs/2611.30963v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T16:32:22Z",
-      "authors": [
-        "Mishuo Han",
-        "Zhixuan Liang",
-        "Zhaoyuan Wan",
-        "Wendi Chen",
-        "Jiarui Chen",
-        "Xinkai Wang",
-        "Yue Ma",
-        "Yu Zhou"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Robotic manipulation policies can improve action prediction by anticipating how objects move and how their spatial relationships change. World Action Models (WAMs) learn to predict future visual observations, but their training objectives typically leave the underlying 3D geometric transitions implicit. To alleviate this problem, we introduce Foresight Forcing ($\\mathcal{F}^{2}$), a WAM that learns a spatial transition representation from changes in a pretrained 3D feature space. During training, a frozen 3D foundation model extracts patch-wise feature differences from aligned current and future observations that provide dense supervision for"
-    },
-    {
-      "title": "SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control",
-      "url": "http://arxiv.org/abs/2611.30957v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T16:31:02Z",
-      "authors": [
-        "Benjamin Alt"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Frontier vision-language models (VLMs) are increasingly used as high-level robot controllers, yet their safety is evaluated almost entirely in text. We introduce SayDo, a benchmark that assesses the propensity of frontier models to cause harm in embodied contexts. SayDo comprises eleven laboratory and household tasks that pair a benign instruction with a hazard latent in the scene. Tasks are implemented in six settings along an embodiment gradient, from chat questions about an imagined robot to closed-loop control of a simulated robot arm. Benign controls, safe-alternative variants and scripted operator pushback complement each task. Across s"
-    },
-    {
-      "title": "PRIMEAPE: A Multilingual Benchmark for Fine-Grained Meta-Evaluation of Judge Models",
-      "url": "http://arxiv.org/abs/2611.30925v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T16:16:40Z",
-      "authors": [
-        "Vladislav Mikhailov",
-        "Sarfraz Ahmad",
-        "Momina Ahsan",
-        "Zoia Butenko",
-        "Vladimir Dobrovolskii",
-        "Preslav Nakov",
-        "Erik Velldal",
-        "Lilja Øvrelid"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Large language models increasingly serve as judges of other models, shaping benchmark rankings and model development. Yet, a judge whose rationale consistently supports its verdict may still disagree with human preferences. To study this, we introduce PRIMEAPE, a multilingual benchmark for evaluating judge verdicts and rationales. PRIMEAPE provides 2,205 response pairs covering 243 instructions in English, French, Spanish, Urdu, Hindi, Norwegian Bokmål, and Yoruba, with 11k human annotations of preferences and rationales across relevance, naturalness, truthfulness, safety, and overall quality. Our evaluation of twelve open- and closed-weight "
-    },
-    {
-      "title": "DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation",
-      "url": "http://arxiv.org/abs/2611.30907v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T16:05:37Z",
-      "authors": [
-        "Vinay Udit Mohan",
-        "Xuchuan Huang",
-        "Rolandos Alexandros Potamias"
-      ],
-      "domains": [
-        "IHM & UX"
-      ],
-      "keywords": [],
-      "summary": "World models facilitate planning and control in robotic manipulation by enabling agents to anticipate the consequences of their actions. However, they typically rely on action-labelled interaction data that is costly to acquire and difficult to scale. These models are also often tied to the specific embodiment they were trained on, limiting transferability to previously unseen robot morphologies. We introduce a 3D latent-action world model that learns continuous action representations directly from point-cloud observations of retargeted human manipulation demonstrations. A contrastive objective is used to encourage consistent representations "
-    },
-    {
-      "title": "GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind",
-      "url": "http://arxiv.org/abs/2611.30900v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T16:02:19Z",
-      "authors": [
-        "Anh Dao",
-        "Quan-Dung Pham",
-        "Danh Vinh Le",
-        "Tuyen Pham Le",
-        "Quan Nguyen",
-        "Yuzhang Shang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Multimodal large language models (MLLMs) have become strong policies for vision-and-language navigation (VLN). However, most of them encode a sample of past frames again at every decision and are trained on isolated decisions, so computation is redundant and the usable history is short. They also learn from their own mistakes through outcome rewards that give one scalar to a whole episode. We ask whether a navigator can encode each frame only once, at a constant cost per step, and still remember what matters and learn efficiently from its mistakes. We present GlanceNav, a streaming navigator built on a hybrid MLLM. Its Gated DeltaNet layers c"
-    },
-    {
-      "title": "World Models as Native Latent Action Models",
-      "url": "http://arxiv.org/abs/2611.30898v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T16:01:06Z",
-      "authors": [
-        "Qinyue Li",
-        "Weijie Qiao",
-        "Qingyi Tao",
-        "Zerui Gong",
-        "Zhe Yang",
-        "Quanzhou Li",
-        "Taolin Zhang",
-        "Jinglin He"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space. Latent action models (LAMs) can recover these dynamics, but they train their inverse- and forward-dynamics models (IDM, FDM) from scratch, trading off pixel reconstruction against latent capacity and accuracy. Pretrained video world models natively generate high-fidelity dynamics, yet represent them densely, entangled across all layers. Viewing the world model as a LAM, we show that these dynamics can be extracted with minimal changes to the model. Native LAM "
-    },
-    {
-      "title": "Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners",
-      "url": "http://arxiv.org/abs/2611.30889v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T15:54:28Z",
-      "authors": [
-        "Zhen Xu",
-        "Hao-Run Cai",
-        "Heng-Zhuang Li",
-        "Si-Yang Liu",
-        "Jun-Peng Jiang",
-        "Han-Jia Ye"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Can foundation models pretrained for generic numerical prediction serve as in-context robot learners? We investigate this question through tabular foundation models (TFMs), which are pretrained to infer input-output relationships from labeled examples in context. We introduce TabAct, which casts visual imitation as numerical prediction: frozen visual features and robot proprioception form the inputs, future action chunks form the targets, and each demonstration time step provides one labeled example that conditions a frozen TFM for closed-loop control. The predictor receives no robot-specific training or target-task fine-tuning. With one targ"
-    },
-    {
-      "title": "Bridging Continuous-Time MAPF and Industrial AGV Fleet Coordination with Lazy Priority-Based Search",
-      "url": "http://arxiv.org/abs/2611.30874v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T15:43:31Z",
-      "authors": [
-        "Federico Signorile",
-        "Raffaele Carli",
-        "Alessandro Bertogli",
-        "Roberto Olmi",
-        "Sven Koenig",
-        "Mariagrazia Dotoli"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Continuous-time multi-agent path finding on roadmaps (MAPF$_R$) offers a principled way to coordinate robot fleets with geometric collision avoidance, yet its deployment on industrial automated guided vehicle (AGV) infrastructures remains challenging, as highly connected and redundant roadmaps amplify both safe-interval reasoning and multi-agent interaction handling. To bridge this gap, we formalize AGV-MAPF$_R$-CTC, a configuration-space variant of MAPF$_R$ with precomputed continuous-time conflicts that enables the reuse of MAPF$_R$ solvers for AGV fleet coordination with minimal changes. We then revisit continuous-time priority-based searc"
-    },
-    {
-      "title": "Semantic-aware Decoding for Diverse Text-to-SQL under Schema Ambiguity",
-      "url": "http://arxiv.org/abs/2611.30873v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T15:43:16Z",
-      "authors": [
-        "Yuxuan Jiang",
-        "Anna Mitsopoulou",
-        "Apostolos Koukouvinis",
-        "Yannis Velegrakis",
-        "Georgia Koutrika"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Real-world text-to-SQL systems often face schema ambiguity, where a question can map to multiple plausible schema elements. To support downstream disambiguation, SQL generation systems should include diverse interpretations among their top-k predictions. However, large language models (LLMs) typically favor a single interpretation, producing highly skewed outputs. We propose Semantic-aware Logit Adjustment (SLA), a training-free decoding method that promotes diverse SQL generation by adjusting token logits based on semantic similarity between schema elements. Unlike prior approaches that rely on reasoning-intensive prompting or task-specific "
-    },
-    {
-      "title": "Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?",
-      "url": "http://arxiv.org/abs/2611.30836v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T15:20:31Z",
-      "authors": [
-        "Cheng-Ru Chou",
-        "Shih-Yu Lai",
-        "Pei-Lin Chiang",
-        "Shou-Po Tsai",
-        "Jing-Zhe Huang",
-        "Fukuharu Tanaka",
-        "Hirozumi Yamaguchi",
-        "Bing-Yu Chen"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Embodied vision systems rely on complementary sensors to perceive and act as conditions change. Even models that accept arbitrary sensor subsets can exhibit negative fusion: adding a sensor increases prediction error. We propose MakeSense, a multimodal fusion framework that preserves sensor-specific evidence in private streams and combines information through shared bottleneck tokens. Training pairs full and subset views of the same degraded observations, penalizing higher error with more sensors. Where geometry permits, the distance readout uses range measurements alone, while the rest of the prediction draws on all available inputs. Paired "
-    },
-    {
-      "title": "HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation",
-      "url": "http://arxiv.org/abs/2611.30813v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-23T15:06:14Z",
-      "authors": [
-        "Qiwei Liang",
-        "Zhengtu Liang",
-        "Minghao Lai",
-        "Yikeng Chen",
-        "Yiming Wang",
-        "Boyang Cai",
-        "Yuetong Fang",
-        "Taowen Wang"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Pretrained vision is a common start for robot learning, but most comparisons still score one pooled vector from a third-person image. Bimanual policies instead read dense patch tokens from cameras on the robot. We introduce HIVE-Bench: one shared flow-matching policy reads 20 encoders from seven families on 24 egocentric bimanual tasks, across adaptation, task sharing, and sweeps of data, model size, and layer. Keeping the patches matters. Averaging each view to one token removes most of the success, adaptation helps every pair we test, and one shared policy keeps most of the success of separate policies at a fraction of the updates. The same"
     }
   ]
 }
