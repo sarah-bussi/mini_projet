@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:59:12Z",
+  "updatedAt": "2026-12-03T07:46:27Z",
   "errors": [],
   "items": [
     {
@@ -97,7 +97,7 @@
       "description": "Accessibility Support data for various HTML, ARIA, CSS, and SVG features",
       "language": "TypeScript",
       "stars": 332,
-      "updatedAt": "2026-11-30T15:29:23Z",
+      "updatedAt": "2026-12-02T15:11:10Z",
       "detectedAt": "2026-11-30T19:28:22Z",
       "source": "GitHub"
     },
@@ -130,7 +130,7 @@
       "description": "Nuxt module to provide accessibility hinting and utilities.",
       "language": "TypeScript",
       "stars": 234,
-      "updatedAt": "2026-11-30T13:49:59Z",
+      "updatedAt": "2026-12-03T00:55:26Z",
       "detectedAt": "2026-09-07T12:44:29Z",
       "source": "GitHub"
     },
@@ -151,8 +151,8 @@
       "url": "https://github.com/GovTechSG/oobee",
       "description": "Oobee (formerly known as Purple A11y) is a customisable, automated web accessibility testing tool that allows software development teams to find and fix accessibility problems to improve persons with disabilities (PWDs) access to digital services.",
       "language": "EJS",
-      "stars": 173,
-      "updatedAt": "2026-12-01T12:12:05Z",
+      "stars": 174,
+      "updatedAt": "2026-12-02T10:57:22Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -284,7 +284,7 @@
       "description": "🌐 A webring for digital accessibility practitioners.",
       "language": "Nunjucks",
       "stars": 75,
-      "updatedAt": "2026-12-01T23:30:49Z",
+      "updatedAt": "2026-12-03T00:07:42Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -366,14 +366,36 @@
       "source": "GitHub"
     },
     {
+      "name": "a11y-llm-eval",
+      "fullName": "microsoft/a11y-llm-eval",
+      "url": "https://github.com/microsoft/a11y-llm-eval",
+      "description": "An eval tool to benchmark how well LLMs generate accessible HTML",
+      "language": "Python",
+      "stars": 64,
+      "updatedAt": "2026-12-03T01:15:16Z",
+      "detectedAt": "2026-12-03T07:46:27Z",
+      "source": "GitHub"
+    },
+    {
       "name": "oobee-desktop",
       "fullName": "GovTechSG/oobee-desktop",
       "url": "https://github.com/GovTechSG/oobee-desktop",
       "description": "Oobee Desktop (formerly Purple A11y) is a customisable, automated web accessibility testing tool that allows software development teams to find and fix accessibility problems to improve persons with disabilities (PWDs) access to digital services.",
       "language": "HTML",
       "stars": 61,
-      "updatedAt": "2026-12-01T12:12:00Z",
+      "updatedAt": "2026-12-02T19:06:10Z",
       "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "eslint-plugin-jsx-a11y-x",
+      "fullName": "eslint-community/eslint-plugin-jsx-a11y-x",
+      "url": "https://github.com/eslint-community/eslint-plugin-jsx-a11y-x",
+      "description": "An ESLint plugin to apply various a11y rules to JSX templates",
+      "language": "JavaScript",
+      "stars": 61,
+      "updatedAt": "2026-12-02T15:33:36Z",
+      "detectedAt": "2026-09-30T12:45:02Z",
       "source": "GitHub"
     },
     {
@@ -418,17 +440,6 @@
       "stars": 58,
       "updatedAt": "2026-11-22T21:10:27Z",
       "detectedAt": "2026-09-05T10:43:01Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "eslint-plugin-jsx-a11y-x",
-      "fullName": "eslint-community/eslint-plugin-jsx-a11y-x",
-      "url": "https://github.com/eslint-community/eslint-plugin-jsx-a11y-x",
-      "description": "An ESLint plugin to apply various a11y rules to JSX templates",
-      "language": "JavaScript",
-      "stars": 58,
-      "updatedAt": "2026-10-27T08:57:18Z",
-      "detectedAt": "2026-09-30T12:45:02Z",
       "source": "GitHub"
     },
     {
@@ -575,6 +586,17 @@
       "source": "GitHub"
     },
     {
+      "name": "a11y-toolkit",
+      "fullName": "kinti/a11y-toolkit",
+      "url": "https://github.com/kinti/a11y-toolkit",
+      "description": "The accessibility layer for AI coding agents, WCAG 2.2: static and rendered audits, contrast over images, blindfold usability testing, PDF/DOCX screening, caption quality, prefers-reduced-motion audit, evidence packs a human can sign. Zero deps",
+      "language": "Python",
+      "stars": 29,
+      "updatedAt": "2026-12-03T02:33:47Z",
+      "detectedAt": "2026-11-24T17:55:19Z",
+      "source": "GitHub"
+    },
+    {
       "name": "codemirror-blocks",
       "fullName": "bootstrapworld/codemirror-blocks",
       "url": "https://github.com/bootstrapworld/codemirror-blocks",
@@ -613,20 +635,9 @@
       "url": "https://github.com/aaron-gh/accessible-android-emulator",
       "description": "Create, run and test Android virtual devices without sighted help: a screen reader from first boot, the full keyboard, and dependable audio.",
       "language": "Rust",
-      "stars": 26,
+      "stars": 27,
       "updatedAt": "2026-11-11T22:34:21Z",
       "detectedAt": "2026-10-07T13:34:53Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "a11y-toolkit",
-      "fullName": "kinti/a11y-toolkit",
-      "url": "https://github.com/kinti/a11y-toolkit",
-      "description": "The accessibility layer for AI coding agents, WCAG 2.2: static and rendered audits, contrast over images, blindfold usability testing, PDF/DOCX screening, caption quality, prefers-reduced-motion audit, evidence packs a human can sign. Zero deps",
-      "language": "Python",
-      "stars": 25,
-      "updatedAt": "2026-11-30T09:31:35Z",
-      "detectedAt": "2026-11-24T17:55:19Z",
       "source": "GitHub"
     },
     {
@@ -669,7 +680,7 @@
       "description": "",
       "language": "TypeScript",
       "stars": 23,
-      "updatedAt": "2026-12-01T21:30:08Z",
+      "updatedAt": "2026-12-02T19:37:33Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -680,7 +691,7 @@
       "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
       "language": "PHP",
       "stars": 22,
-      "updatedAt": "2026-12-01T20:47:57Z",
+      "updatedAt": "2026-12-02T21:04:19Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -746,7 +757,7 @@
       "description": "Design system built with A11Y in mind",
       "language": "TypeScript",
       "stars": 19,
-      "updatedAt": "2026-11-24T16:00:30Z",
+      "updatedAt": "2026-12-02T15:55:33Z",
       "detectedAt": "2026-09-25T11:58:03Z",
       "source": "GitHub"
     },
@@ -801,7 +812,7 @@
       "description": "A Quarto Reveal.js plugin extension providing accessibility (a11y) enhancements for presentations.",
       "language": "JavaScript",
       "stars": 15,
-      "updatedAt": "2026-12-01T23:07:26Z",
+      "updatedAt": "2026-12-02T21:29:56Z",
       "detectedAt": "2026-09-07T12:44:29Z",
       "source": "GitHub"
     },
