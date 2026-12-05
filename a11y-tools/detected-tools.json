@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:01:25Z",
+  "updatedAt": "2026-12-05T15:45:42Z",
   "errors": [],
   "items": [
     {
@@ -52,8 +52,8 @@
       "url": "https://github.com/flyntwp/flynt",
       "description": "Component based WordPress starter theme, powered by ACF Pro and Timber, optimized for performance and a11y.",
       "language": "PHP",
-      "stars": 808,
-      "updatedAt": "2026-11-11T11:09:04Z",
+      "stars": 807,
+      "updatedAt": "2026-12-04T21:30:31Z",
       "detectedAt": "2026-11-11T14:31:14Z",
       "source": "GitHub"
     },
@@ -251,7 +251,7 @@
       "description": "Screen reader automation library for Playwright testing.",
       "language": "TypeScript",
       "stars": 86,
-      "updatedAt": "2026-10-25T19:41:15Z",
+      "updatedAt": "2026-12-04T15:15:52Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -262,7 +262,7 @@
       "description": "Ameba Accessibility Guidelines",
       "language": "CSS",
       "stars": 83,
-      "updatedAt": "2026-12-03T20:48:28Z",
+      "updatedAt": "2026-12-05T09:25:03Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -377,6 +377,17 @@
       "source": "GitHub"
     },
     {
+      "name": "a11y-specialist-skills",
+      "fullName": "masuP9/a11y-specialist-skills",
+      "url": "https://github.com/masuP9/a11y-specialist-skills",
+      "description": "Accessibility specialist skills plugin for Claude Code.",
+      "language": "TypeScript",
+      "stars": 62,
+      "updatedAt": "2026-12-05T10:39:26Z",
+      "detectedAt": "2026-09-12T10:55:42Z",
+      "source": "GitHub"
+    },
+    {
       "name": "oobee-desktop",
       "fullName": "GovTechSG/oobee-desktop",
       "url": "https://github.com/GovTechSG/oobee-desktop",
@@ -396,17 +407,6 @@
       "stars": 61,
       "updatedAt": "2026-12-02T15:33:36Z",
       "detectedAt": "2026-09-30T12:45:02Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "a11y-specialist-skills",
-      "fullName": "masuP9/a11y-specialist-skills",
-      "url": "https://github.com/masuP9/a11y-specialist-skills",
-      "description": "Accessibility specialist skills plugin for Claude Code.",
-      "language": "TypeScript",
-      "stars": 61,
-      "updatedAt": "2026-11-11T09:10:05Z",
-      "detectedAt": "2026-09-12T10:55:42Z",
       "source": "GitHub"
     },
     {
@@ -492,8 +492,8 @@
       "url": "https://github.com/mizchi/vlmkit",
       "description": "VRT + Semantic Verification Harness — Visual regression testing with a11y semantic verification, AI reasoning, and multi-step goal runner",
       "language": "TypeScript",
-      "stars": 43,
-      "updatedAt": "2026-12-01T22:16:09Z",
+      "stars": 44,
+      "updatedAt": "2026-12-05T10:46:48Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -592,7 +592,7 @@
       "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
       "language": "TypeScript",
       "stars": 29,
-      "updatedAt": "2026-12-04T12:08:50Z",
+      "updatedAt": "2026-12-05T14:44:04Z",
       "detectedAt": "2026-10-30T13:08:46Z",
       "source": "GitHub"
     },
@@ -635,7 +635,7 @@
       "url": "https://github.com/aaron-gh/accessible-android-emulator",
       "description": "Create, run and test Android virtual devices without sighted help: a screen reader from first boot, the full keyboard, and dependable audio.",
       "language": "Rust",
-      "stars": 27,
+      "stars": 28,
       "updatedAt": "2026-11-11T22:34:21Z",
       "detectedAt": "2026-10-07T13:34:53Z",
       "source": "GitHub"
@@ -685,25 +685,25 @@
       "source": "GitHub"
     },
     {
-      "name": "accessibility-checker",
-      "fullName": "equalizedigital/accessibility-checker",
-      "url": "https://github.com/equalizedigital/accessibility-checker",
-      "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
-      "language": "PHP",
-      "stars": 22,
-      "updatedAt": "2026-12-04T14:40:05Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
-      "source": "GitHub"
-    },
-    {
       "name": "audits",
       "fullName": "A11y-Pulse/audits",
       "url": "https://github.com/A11y-Pulse/audits",
       "description": "Automated interaction-driven web accessibility testing",
       "language": "TypeScript",
       "stars": 22,
-      "updatedAt": "2026-11-29T09:39:52Z",
+      "updatedAt": "2026-12-05T07:24:16Z",
       "detectedAt": "2026-09-25T11:58:03Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "accessibility-checker",
+      "fullName": "equalizedigital/accessibility-checker",
+      "url": "https://github.com/equalizedigital/accessibility-checker",
+      "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
+      "language": "PHP",
+      "stars": 22,
+      "updatedAt": "2026-12-04T22:39:07Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
     {
@@ -735,7 +735,7 @@
       "description": "Playwright, but built for AI agents: the browser API models already know, token-efficient a11y snapshots, and scroll-driven collection over the network. Zero-port CDP underneath.",
       "language": "TypeScript",
       "stars": 20,
-      "updatedAt": "2026-12-01T09:29:58Z",
+      "updatedAt": "2026-12-05T15:41:55Z",
       "detectedAt": "2026-10-27T12:24:01Z",
       "source": "GitHub"
     },
@@ -778,7 +778,7 @@
       "url": "https://github.com/visionably/outloud",
       "description": "What a PDF says out loud. The PDF accessibility checker that runs anywhere: PDF/UA-1 + WCAG 2.2 in your terminal, CI and browser, plus the semantic checks validators cannot make.",
       "language": "Python",
-      "stars": 17,
+      "stars": 18,
       "updatedAt": "2026-10-06T02:48:03Z",
       "detectedAt": "2026-09-19T11:09:36Z",
       "source": "GitHub"
@@ -876,9 +876,9 @@
       "fullName": "marlon-sousa/screen-readers-mcp",
       "url": "https://github.com/marlon-sousa/screen-readers-mcp",
       "description": "MCP server for AI-agent control of screen readers — drive gestures, capture speech/braille, and automate add-on testing. NVDA today; JAWS/TalkBack bridges planned.",
-      "language": "Swift",
+      "language": "Python",
       "stars": 11,
-      "updatedAt": "2026-12-04T14:57:52Z",
+      "updatedAt": "2026-12-05T13:36:55Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
