@@ -1,11 +1,6 @@
 {
-  "updatedAt": "2026-12-05T15:56:18Z",
-  "errors": [
-    {
-      "source": "HAL",
-      "error": "<urlopen error timed out>"
-    }
-  ],
+  "updatedAt": "2026-12-06T15:57:35Z",
+  "errors": [],
   "items": [
     {
       "title": "Les formations pour adultes dans les mondes agricoles et ruraux comme observatoires des trajectoires sociales : insertion, reconversions et aspirations à l’émancipation [Appel en cours]",
@@ -1266,6 +1261,18 @@
       "summary": "Visual instruction tuning effectively adapts a pre-trained Large Language Model (LLM) to process image information alongside text. Yet it remains unclear how visual features are embedded within the layer-wise hierarchy of abstractions in the LLM backbone. Across a diverse set of vision-language architectures, we show that instruction tuning primarily serves as a bridge, embedding visual features directly into the intermediate semantic layers of the LLM, bypassing the early layers de- voted to unimodal processing. With probing analyses and causal interventions, we show that these intermediate layers constitute the semantic core of vision-langu"
     },
     {
+      "title": "Anne Alombert, Alban Leveau-Vallier et Baptiste Loreaux (dirs), Penser l’intelligence artificielle. Enjeux philosophiques, politiques et culturels de l’automatisation numérique, Dijon, Les Presses du réel, coll. La Grande Collection Artec, 2025, 295 pages",
+      "url": "https://hal.umontpellier.fr/hal-05895757v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-04T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": ""
+    },
+    {
       "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
       "url": "http://arxiv.org/abs/2612.06306v1",
       "source": "arXiv",
@@ -2466,6 +2473,36 @@
         "Éthique de l'intelligence artificielle"
       ],
       "summary": "As artificial intelligence systems approach near-total recall of human digital footprints, they face a fundamental ethical challenge: transitioning from passive data processing to automated epistemic judgment. Drawing upon classical literary and philosophical archetypes—specifically retributive knowledge in Alexandre Dumas’s The Count of Monte Cristo and Christian ethical anthropology—this working paper examines the systemic risks of \"unconstrained omniscience\" in computational systems. To prevent algorithms from functioning as instruments of social destruction, the author proposes a formal framework of Epistemic Restraint and Temporal Sovere"
+    },
+    {
+      "title": "Le « génie asocial » dans les médias : imaginaire collectif, neurodivergence, stéréotypes, et régime de vérité",
+      "url": "https://hal.science/hal-05895706v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-03T00:00:00Z",
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": ""
+    },
+    {
+      "title": "« Handicaps sensoriels et réflexivité filmique : pour un cinéma atypique »",
+      "url": "https://hal.science/hal-05895539v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-03T00:00:00Z",
+      "domains": [
+        "Handicap & société"
+      ],
+      "keywords": [
+        "Film theory",
+        "Crip studies",
+        "Sensory disability films",
+        "Film studies",
+        "Disability studies"
+      ],
+      "summary": ""
     },
     {
       "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
@@ -5195,64 +5232,6 @@
       ],
       "keywords": [],
       "summary": "Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream performance is preserved. Repairing such failures is challenging because the original distillation corpus is often unavailable, while direct preference optimization may alter capabilities inherited from the teacher. We propose a targeted repair framework based on the proximal Bregman response function (PBRF) that addresses both limitations. We estimate the curvature required for PBRF using a surrogate proxy dataset, removing dependence on the origin"
-    },
-    {
-      "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
-      "url": "http://arxiv.org/abs/2611.34785v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-25T17:42:31Z",
-      "authors": [
-        "Bich Ngoc Doan",
-        "Hanna Yukhymenko",
-        "Imanol Schlag"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeline that generates detailed user personas and uses them to augment existing user prompts from their point of view, producing a bank of over 740000 structured synthetic personas detailing their background and communication behaviors, and a corpus of ro"
-    },
-    {
-      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
-      "url": "http://arxiv.org/abs/2611.34778v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-25T17:39:10Z",
-      "authors": [
-        "Yuxiang Lai",
-        "Jike Zhong",
-        "Yu-Jhe Li",
-        "Lan Wang",
-        "Chengzhi Liu",
-        "Youbao Tang",
-        "Ming Li",
-        "Xi Xiao"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Recent vision-language models (VLMs) can act as robot-use agents that understand diverse scenes and control robots through policy code and tools. However, they predict 3D gripper poses poorly even with extended reasoning, struggling with precise manipulation. Vision-language-action (VLA) and world-action (WAM) models are the opposite: they execute fast, smooth control on trained tasks, yet fail under domain shifts or when tasks require long-horizon memory and reasoning. Agentic robots therefore combine VLM reasoning and perception with precise VLA/WAM control through a policy harness. Yet harness design spans thousands of configurations, shif"
-    },
-    {
-      "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense",
-      "url": "http://arxiv.org/abs/2611.34770v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-11-25T17:35:27Z",
-      "authors": [
-        "Alessandro Cantelli-Forti",
-        "Isabella Marasco",
-        "Hosam Alamleh",
-        "Giada Boschi",
-        "Michele Colajanni"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Large language models (LLMs) are transforming the economics of intrusion by reducing the attacker's cost to scan and adapt, while tempting defenders into unbounded compute. We argue that cyber deception should be judged by the cost exchange it imposes, not by realism or detection, and that the primitive making that exchange favorable is adversary-specific persistent state. Rather than a honeypot that resets or merges sessions, each recognized adversary re-enters the world it believes it has compromised, kept coherent with its own past actions and isolated from every other adversary, while the language model acts only as a constrained renderer"
     }
   ]
 }
