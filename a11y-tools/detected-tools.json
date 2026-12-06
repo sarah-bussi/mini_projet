@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:45:42Z",
+  "updatedAt": "2026-12-06T15:47:42Z",
   "errors": [],
   "items": [
     {
@@ -586,25 +586,25 @@
       "source": "GitHub"
     },
     {
-      "name": "codemirror-blocks",
-      "fullName": "bootstrapworld/codemirror-blocks",
-      "url": "https://github.com/bootstrapworld/codemirror-blocks",
-      "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
-      "language": "TypeScript",
-      "stars": 29,
-      "updatedAt": "2026-12-05T14:44:04Z",
-      "detectedAt": "2026-10-30T13:08:46Z",
-      "source": "GitHub"
-    },
-    {
       "name": "a11y-toolkit",
       "fullName": "kinti/a11y-toolkit",
       "url": "https://github.com/kinti/a11y-toolkit",
       "description": "The accessibility layer for AI coding agents, WCAG 2.2: static and rendered audits, contrast over images, blindfold usability testing, PDF/DOCX screening, caption quality, prefers-reduced-motion audit, evidence packs a human can sign. Zero deps",
       "language": "Python",
       "stars": 29,
-      "updatedAt": "2026-12-03T02:33:47Z",
+      "updatedAt": "2026-12-06T14:31:03Z",
       "detectedAt": "2026-11-24T17:55:19Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "codemirror-blocks",
+      "fullName": "bootstrapworld/codemirror-blocks",
+      "url": "https://github.com/bootstrapworld/codemirror-blocks",
+      "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
+      "language": "TypeScript",
+      "stars": 29,
+      "updatedAt": "2026-12-05T21:08:01Z",
+      "detectedAt": "2026-10-30T13:08:46Z",
       "source": "GitHub"
     },
     {
@@ -688,10 +688,10 @@
       "name": "audits",
       "fullName": "A11y-Pulse/audits",
       "url": "https://github.com/A11y-Pulse/audits",
-      "description": "Automated interaction-driven web accessibility testing",
+      "description": "Pulse Engine: the automated interaction-driven web accessibility engine that powers A11y Pulse.",
       "language": "TypeScript",
       "stars": 22,
-      "updatedAt": "2026-12-05T07:24:16Z",
+      "updatedAt": "2026-12-05T22:34:35Z",
       "detectedAt": "2026-09-25T11:58:03Z",
       "source": "GitHub"
     },
@@ -724,7 +724,7 @@
       "description": "Security and code-quality ESLint plugins — 495 rules across 31 plugins: 290 security rules mapped to CWE + OWASP, 107 quality, 98 React/a11y. ESLint 8.40/9/10 + Oxlint. The lint layer AI-generated code needs.",
       "language": "TypeScript",
       "stars": 21,
-      "updatedAt": "2026-12-03T10:16:19Z",
+      "updatedAt": "2026-12-06T15:33:25Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -734,8 +734,8 @@
       "url": "https://github.com/code-yeongyu/omowright",
       "description": "Playwright, but built for AI agents: the browser API models already know, token-efficient a11y snapshots, and scroll-driven collection over the network. Zero-port CDP underneath.",
       "language": "TypeScript",
-      "stars": 20,
-      "updatedAt": "2026-12-05T15:41:55Z",
+      "stars": 21,
+      "updatedAt": "2026-12-05T16:04:25Z",
       "detectedAt": "2026-10-27T12:24:01Z",
       "source": "GitHub"
     },
@@ -839,6 +839,28 @@
       "source": "GitHub"
     },
     {
+      "name": "ecom-a11y-audit",
+      "fullName": "kgelster/ecom-a11y-audit",
+      "url": "https://github.com/kgelster/ecom-a11y-audit",
+      "description": "Finds the accessibility failures your Shopify apps inject, and blames the right party: theme or app. WCAG 2.2 AA agent skill that never claims compliance from a clean scan.",
+      "language": "JavaScript",
+      "stars": 13,
+      "updatedAt": "2026-12-05T22:44:07Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "screen-readers-mcp",
+      "fullName": "marlon-sousa/screen-readers-mcp",
+      "url": "https://github.com/marlon-sousa/screen-readers-mcp",
+      "description": "MCP server for AI-agent control of screen readers — drive gestures, capture speech/braille, and automate add-on testing. NVDA today; JAWS/TalkBack bridges planned.",
+      "language": "Python",
+      "stars": 12,
+      "updatedAt": "2026-12-06T02:16:11Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
       "name": "a11y-hub",
       "fullName": "inakuhn/a11y-hub",
       "url": "https://github.com/inakuhn/a11y-hub",
@@ -858,28 +880,6 @@
       "stars": 12,
       "updatedAt": "2026-11-09T23:48:12Z",
       "detectedAt": "2026-11-10T15:00:19Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "ecom-a11y-audit",
-      "fullName": "kgelster/ecom-a11y-audit",
-      "url": "https://github.com/kgelster/ecom-a11y-audit",
-      "description": "Finds the accessibility failures your Shopify apps inject, and blames the right party: theme or app. WCAG 2.2 AA agent skill that never claims compliance from a clean scan.",
-      "language": "JavaScript",
-      "stars": 12,
-      "updatedAt": "2026-10-18T00:14:52Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "screen-readers-mcp",
-      "fullName": "marlon-sousa/screen-readers-mcp",
-      "url": "https://github.com/marlon-sousa/screen-readers-mcp",
-      "description": "MCP server for AI-agent control of screen readers — drive gestures, capture speech/braille, and automate add-on testing. NVDA today; JAWS/TalkBack bridges planned.",
-      "language": "Python",
-      "stars": 11,
-      "updatedAt": "2026-12-05T13:36:55Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
     {
