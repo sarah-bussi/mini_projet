@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:53:45Z",
+  "updatedAt": "2026-12-08T18:44:54Z",
   "errors": [],
   "items": [
     {
@@ -30,8 +30,8 @@
       "url": "https://github.com/brunopulis/awesome-a11y",
       "description": "A curate list about A11Y",
       "language": null,
-      "stars": 2009,
-      "updatedAt": "2026-11-23T14:34:27Z",
+      "stars": 2016,
+      "updatedAt": "2026-12-08T15:08:28Z",
       "detectedAt": "2026-11-23T18:26:23Z",
       "source": "GitHub"
     },
@@ -86,7 +86,7 @@
       "description": "Nuxt module that shows hints for aspects of your application such as Performance, A11Y, Security, and more!",
       "language": "TypeScript",
       "stars": 348,
-      "updatedAt": "2026-11-21T11:04:22Z",
+      "updatedAt": "2026-12-07T22:09:17Z",
       "detectedAt": "2026-09-15T11:52:35Z",
       "source": "GitHub"
     },
@@ -438,7 +438,7 @@
       "description": "A user-friendly automatic content accessibility checker.",
       "language": "JavaScript",
       "stars": 58,
-      "updatedAt": "2026-11-22T21:10:27Z",
+      "updatedAt": "2026-12-08T02:18:12Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -586,25 +586,25 @@
       "source": "GitHub"
     },
     {
+      "name": "a11y-toolkit",
+      "fullName": "kinti/a11y-toolkit",
+      "url": "https://github.com/kinti/a11y-toolkit",
+      "description": "The accessibility layer for AI coding agents, WCAG 2.2: static and rendered audits, contrast over images, blindfold usability testing, PDF/DOCX screening, caption quality, prefers-reduced-motion audit, evidence packs a human can sign. Zero deps",
+      "language": "Python",
+      "stars": 30,
+      "updatedAt": "2026-12-08T16:10:12Z",
+      "detectedAt": "2026-11-24T17:55:19Z",
+      "source": "GitHub"
+    },
+    {
       "name": "codemirror-blocks",
       "fullName": "bootstrapworld/codemirror-blocks",
       "url": "https://github.com/bootstrapworld/codemirror-blocks",
       "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
       "language": "TypeScript",
       "stars": 29,
-      "updatedAt": "2026-12-07T19:00:05Z",
+      "updatedAt": "2026-12-08T14:59:18Z",
       "detectedAt": "2026-10-30T13:08:46Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "a11y-toolkit",
-      "fullName": "kinti/a11y-toolkit",
-      "url": "https://github.com/kinti/a11y-toolkit",
-      "description": "The accessibility layer for AI coding agents, WCAG 2.2: static and rendered audits, contrast over images, blindfold usability testing, PDF/DOCX screening, caption quality, prefers-reduced-motion audit, evidence packs a human can sign. Zero deps",
-      "language": "Python",
-      "stars": 29,
-      "updatedAt": "2026-12-07T01:10:20Z",
-      "detectedAt": "2026-11-24T17:55:19Z",
       "source": "GitHub"
     },
     {
@@ -680,7 +680,7 @@
       "description": "",
       "language": "TypeScript",
       "stars": 23,
-      "updatedAt": "2026-12-02T19:37:33Z",
+      "updatedAt": "2026-12-07T22:16:08Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -724,7 +724,7 @@
       "description": "Security and code-quality ESLint plugins — 495 rules across 31 plugins: 290 security rules mapped to CWE + OWASP, 107 quality, 98 React/a11y. ESLint 8.40/9/10 + Oxlint. The lint layer AI-generated code needs.",
       "language": "TypeScript",
       "stars": 21,
-      "updatedAt": "2026-12-07T19:45:01Z",
+      "updatedAt": "2026-12-08T13:15:57Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -735,7 +735,7 @@
       "description": "Playwright, but built for AI agents: the browser API models already know, token-efficient a11y snapshots, and scroll-driven collection over the network. Zero-port CDP underneath.",
       "language": "TypeScript",
       "stars": 21,
-      "updatedAt": "2026-12-05T16:04:25Z",
+      "updatedAt": "2026-12-08T09:55:42Z",
       "detectedAt": "2026-10-27T12:24:01Z",
       "source": "GitHub"
     },
@@ -778,7 +778,7 @@
       "url": "https://github.com/visionably/outloud",
       "description": "What a PDF says out loud. The PDF accessibility checker that runs anywhere: PDF/UA-1 + WCAG 2.2 in your terminal, CI and browser, plus the semantic checks validators cannot make.",
       "language": "Python",
-      "stars": 18,
+      "stars": 19,
       "updatedAt": "2026-10-06T02:48:03Z",
       "detectedAt": "2026-09-19T11:09:36Z",
       "source": "GitHub"
@@ -839,6 +839,17 @@
       "source": "GitHub"
     },
     {
+      "name": "screen-readers-mcp",
+      "fullName": "marlon-sousa/screen-readers-mcp",
+      "url": "https://github.com/marlon-sousa/screen-readers-mcp",
+      "description": "MCP server for AI-agent control of screen readers — drive gestures, capture speech/braille, and automate add-on testing. NVDA today; JAWS/TalkBack bridges planned.",
+      "language": "Python",
+      "stars": 13,
+      "updatedAt": "2026-12-06T02:16:11Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
       "name": "ecom-a11y-audit",
       "fullName": "kgelster/ecom-a11y-audit",
       "url": "https://github.com/kgelster/ecom-a11y-audit",
@@ -846,17 +857,6 @@
       "language": "JavaScript",
       "stars": 13,
       "updatedAt": "2026-12-05T22:44:07Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "screen-readers-mcp",
-      "fullName": "marlon-sousa/screen-readers-mcp",
-      "url": "https://github.com/marlon-sousa/screen-readers-mcp",
-      "description": "MCP server for AI-agent control of screen readers — drive gestures, capture speech/braille, and automate add-on testing. NVDA today; JAWS/TalkBack bridges planned.",
-      "language": "Python",
-      "stars": 12,
-      "updatedAt": "2026-12-06T02:16:11Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
