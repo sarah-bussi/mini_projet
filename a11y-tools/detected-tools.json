@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:44:54Z",
+  "updatedAt": "2026-12-09T21:19:25Z",
   "errors": [],
   "items": [
     {
@@ -30,8 +30,8 @@
       "url": "https://github.com/brunopulis/awesome-a11y",
       "description": "A curate list about A11Y",
       "language": null,
-      "stars": 2016,
-      "updatedAt": "2026-12-08T15:08:28Z",
+      "stars": 2018,
+      "updatedAt": "2026-12-09T13:00:21Z",
       "detectedAt": "2026-11-23T18:26:23Z",
       "source": "GitHub"
     },
@@ -162,7 +162,7 @@
       "url": "https://github.com/guidepup/virtual-screen-reader",
       "description": "Virtual Screen Reader is a screen reader simulator for testing.",
       "language": "TypeScript",
-      "stars": 158,
+      "stars": 159,
       "updatedAt": "2026-12-06T18:23:55Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
@@ -392,9 +392,9 @@
       "fullName": "GovTechSG/oobee-desktop",
       "url": "https://github.com/GovTechSG/oobee-desktop",
       "description": "Oobee Desktop (formerly Purple A11y) is a customisable, automated web accessibility testing tool that allows software development teams to find and fix accessibility problems to improve persons with disabilities (PWDs) access to digital services.",
-      "language": "HTML",
+      "language": "JavaScript",
       "stars": 61,
-      "updatedAt": "2026-12-02T19:06:10Z",
+      "updatedAt": "2026-12-09T10:30:25Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -581,7 +581,7 @@
       "description": "Repository for the maintenance of the schema.org accessibility property values for discoverability.",
       "language": "HTML",
       "stars": 31,
-      "updatedAt": "2026-10-07T17:58:19Z",
+      "updatedAt": "2026-12-09T19:47:44Z",
       "detectedAt": "2026-10-08T13:40:27Z",
       "source": "GitHub"
     },
@@ -592,7 +592,7 @@
       "description": "The accessibility layer for AI coding agents, WCAG 2.2: static and rendered audits, contrast over images, blindfold usability testing, PDF/DOCX screening, caption quality, prefers-reduced-motion audit, evidence packs a human can sign. Zero deps",
       "language": "Python",
       "stars": 30,
-      "updatedAt": "2026-12-08T16:10:12Z",
+      "updatedAt": "2026-12-09T13:42:45Z",
       "detectedAt": "2026-11-24T17:55:19Z",
       "source": "GitHub"
     },
@@ -603,7 +603,7 @@
       "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
       "language": "TypeScript",
       "stars": 29,
-      "updatedAt": "2026-12-08T14:59:18Z",
+      "updatedAt": "2026-12-09T19:23:10Z",
       "detectedAt": "2026-10-30T13:08:46Z",
       "source": "GitHub"
     },
@@ -635,7 +635,7 @@
       "url": "https://github.com/aaron-gh/accessible-android-emulator",
       "description": "Create, run and test Android virtual devices without sighted help: a screen reader from first boot, the full keyboard, and dependable audio.",
       "language": "Rust",
-      "stars": 28,
+      "stars": 27,
       "updatedAt": "2026-11-11T22:34:21Z",
       "detectedAt": "2026-10-07T13:34:53Z",
       "source": "GitHub"
@@ -680,7 +680,7 @@
       "description": "",
       "language": "TypeScript",
       "stars": 23,
-      "updatedAt": "2026-12-07T22:16:08Z",
+      "updatedAt": "2026-12-09T18:43:33Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -691,7 +691,7 @@
       "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
       "language": "PHP",
       "stars": 22,
-      "updatedAt": "2026-12-07T14:51:49Z",
+      "updatedAt": "2026-12-09T21:10:18Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -724,7 +724,7 @@
       "description": "Security and code-quality ESLint plugins — 495 rules across 31 plugins: 290 security rules mapped to CWE + OWASP, 107 quality, 98 React/a11y. ESLint 8.40/9/10 + Oxlint. The lint layer AI-generated code needs.",
       "language": "TypeScript",
       "stars": 21,
-      "updatedAt": "2026-12-08T13:15:57Z",
+      "updatedAt": "2026-12-09T15:37:37Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -812,7 +812,7 @@
       "description": "A Quarto Reveal.js plugin extension providing accessibility (a11y) enhancements for presentations.",
       "language": "JavaScript",
       "stars": 15,
-      "updatedAt": "2026-12-02T21:29:56Z",
+      "updatedAt": "2026-12-09T18:45:54Z",
       "detectedAt": "2026-09-07T12:44:29Z",
       "source": "GitHub"
     },
@@ -828,6 +828,17 @@
       "source": "GitHub"
     },
     {
+      "name": "screen-readers-mcp",
+      "fullName": "marlon-sousa/screen-readers-mcp",
+      "url": "https://github.com/marlon-sousa/screen-readers-mcp",
+      "description": "MCP server for AI-agent control of screen readers — drive gestures, capture speech/braille, and automate add-on testing. NVDA today; JAWS/TalkBack bridges planned.",
+      "language": "Python",
+      "stars": 14,
+      "updatedAt": "2026-12-06T02:16:11Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
       "name": "chrome-bridge",
       "fullName": "siropkin/chrome-bridge",
       "url": "https://github.com/siropkin/chrome-bridge",
@@ -836,17 +847,6 @@
       "stars": 14,
       "updatedAt": "2026-10-14T23:15:27Z",
       "detectedAt": "2026-09-09T11:32:52Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "screen-readers-mcp",
-      "fullName": "marlon-sousa/screen-readers-mcp",
-      "url": "https://github.com/marlon-sousa/screen-readers-mcp",
-      "description": "MCP server for AI-agent control of screen readers — drive gestures, capture speech/braille, and automate add-on testing. NVDA today; JAWS/TalkBack bridges planned.",
-      "language": "Python",
-      "stars": 13,
-      "updatedAt": "2026-12-06T02:16:11Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
     {
