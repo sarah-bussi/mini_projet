@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:19:25Z",
+  "updatedAt": "2026-12-10T23:03:56Z",
   "errors": [],
   "items": [
     {
@@ -64,7 +64,7 @@
       "description": "IBM Equal Access Accessibility Checker contains tools to automate accessibility checking from a browser or in a continuous development/build environment",
       "language": "JavaScript",
       "stars": 789,
-      "updatedAt": "2026-11-13T22:50:11Z",
+      "updatedAt": "2026-12-10T20:35:36Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -151,8 +151,8 @@
       "url": "https://github.com/GovTechSG/oobee",
       "description": "Oobee (formerly known as Purple A11y) is a customisable, automated web accessibility testing tool that allows software development teams to find and fix accessibility problems to improve persons with disabilities (PWDs) access to digital services.",
       "language": "EJS",
-      "stars": 174,
-      "updatedAt": "2026-12-02T10:57:22Z",
+      "stars": 175,
+      "updatedAt": "2026-12-10T15:13:32Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -262,7 +262,7 @@
       "description": "Ameba Accessibility Guidelines",
       "language": "CSS",
       "stars": 83,
-      "updatedAt": "2026-12-07T09:08:44Z",
+      "updatedAt": "2026-12-10T20:19:30Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -394,7 +394,7 @@
       "description": "Oobee Desktop (formerly Purple A11y) is a customisable, automated web accessibility testing tool that allows software development teams to find and fix accessibility problems to improve persons with disabilities (PWDs) access to digital services.",
       "language": "JavaScript",
       "stars": 61,
-      "updatedAt": "2026-12-09T10:30:25Z",
+      "updatedAt": "2026-12-10T03:44:25Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -603,7 +603,7 @@
       "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
       "language": "TypeScript",
       "stars": 29,
-      "updatedAt": "2026-12-09T19:23:10Z",
+      "updatedAt": "2026-12-10T20:15:54Z",
       "detectedAt": "2026-10-30T13:08:46Z",
       "source": "GitHub"
     },
@@ -641,6 +641,17 @@
       "source": "GitHub"
     },
     {
+      "name": "w3ag",
+      "fullName": "nirholas/w3ag",
+      "url": "https://github.com/nirholas/w3ag",
+      "description": "Web3 accessibility guidelines (W3AG): WCAG-style success criteria for crypto wallets, transaction signing and DeFi UIs, with React components and the w3ag-audit CLI that scans React and TypeScript code for a11y violations.",
+      "language": "TypeScript",
+      "stars": 26,
+      "updatedAt": "2026-12-10T08:45:02Z",
+      "detectedAt": "2026-12-10T23:03:56Z",
+      "source": "GitHub"
+    },
+    {
       "name": "ace-gui",
       "fullName": "daisy/ace-gui",
       "url": "https://github.com/daisy/ace-gui",
@@ -658,7 +669,7 @@
       "description": "An accessibility-first styling playground — how much of accessibility the modern web platform handles natively, with little to no JavaScript. WCAG rules you can break, cutting-edge CSS showcases, tokens and cascade layers.",
       "language": "Vue",
       "stars": 24,
-      "updatedAt": "2026-12-01T10:01:20Z",
+      "updatedAt": "2026-12-10T15:51:15Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -671,6 +682,17 @@
       "stars": 24,
       "updatedAt": "2026-11-15T11:43:54Z",
       "detectedAt": "2026-09-15T11:52:35Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "omowright",
+      "fullName": "code-yeongyu/omowright",
+      "url": "https://github.com/code-yeongyu/omowright",
+      "description": "Playwright, but built for AI agents: the browser API models already know, token-efficient a11y snapshots, and scroll-driven collection over the network. Zero-port CDP underneath.",
+      "language": "TypeScript",
+      "stars": 23,
+      "updatedAt": "2026-12-10T14:09:05Z",
+      "detectedAt": "2026-10-27T12:24:01Z",
       "source": "GitHub"
     },
     {
@@ -691,7 +713,7 @@
       "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
       "language": "PHP",
       "stars": 22,
-      "updatedAt": "2026-12-09T21:10:18Z",
+      "updatedAt": "2026-12-10T20:14:15Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -702,7 +724,7 @@
       "description": "Pulse Engine: the automated interaction-driven web accessibility engine that powers A11y Pulse.",
       "language": "TypeScript",
       "stars": 22,
-      "updatedAt": "2026-12-05T22:34:35Z",
+      "updatedAt": "2026-12-10T08:13:15Z",
       "detectedAt": "2026-09-25T11:58:03Z",
       "source": "GitHub"
     },
@@ -729,17 +751,6 @@
       "source": "GitHub"
     },
     {
-      "name": "omowright",
-      "fullName": "code-yeongyu/omowright",
-      "url": "https://github.com/code-yeongyu/omowright",
-      "description": "Playwright, but built for AI agents: the browser API models already know, token-efficient a11y snapshots, and scroll-driven collection over the network. Zero-port CDP underneath.",
-      "language": "TypeScript",
-      "stars": 21,
-      "updatedAt": "2026-12-08T09:55:42Z",
-      "detectedAt": "2026-10-27T12:24:01Z",
-      "source": "GitHub"
-    },
-    {
       "name": "wp-a11y-docs",
       "fullName": "wpaccessibility/wp-a11y-docs",
       "url": "https://github.com/wpaccessibility/wp-a11y-docs",
@@ -757,7 +768,7 @@
       "description": "Design system built with A11Y in mind",
       "language": "TypeScript",
       "stars": 19,
-      "updatedAt": "2026-12-07T13:50:00Z",
+      "updatedAt": "2026-12-10T17:33:47Z",
       "detectedAt": "2026-09-25T11:58:03Z",
       "source": "GitHub"
     },
@@ -1045,6 +1056,17 @@
       "stars": 6,
       "updatedAt": "2026-03-24T21:27:56Z",
       "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "pomitka",
+      "fullName": "pqoqubbw/pomitka",
+      "url": "https://github.com/pqoqubbw/pomitka",
+      "description": "Accessibility checker that runs inside your web app in development. It outlines WCAG problems on the live page, keeps checking as you click and type, and gives coding agents the same findings from a CLI.",
+      "language": "HTML",
+      "stars": 5,
+      "updatedAt": "2026-12-10T20:06:57Z",
+      "detectedAt": "2026-12-10T23:03:56Z",
       "source": "GitHub"
     },
     {
