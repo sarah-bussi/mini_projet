@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:03:56Z",
+  "updatedAt": "2026-12-11T23:42:48Z",
   "errors": [],
   "items": [
     {
@@ -64,7 +64,7 @@
       "description": "IBM Equal Access Accessibility Checker contains tools to automate accessibility checking from a browser or in a continuous development/build environment",
       "language": "JavaScript",
       "stars": 789,
-      "updatedAt": "2026-12-10T20:35:36Z",
+      "updatedAt": "2026-12-11T21:05:29Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -163,7 +163,7 @@
       "description": "Virtual Screen Reader is a screen reader simulator for testing.",
       "language": "TypeScript",
       "stars": 159,
-      "updatedAt": "2026-12-06T18:23:55Z",
+      "updatedAt": "2026-12-11T16:11:18Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -223,6 +223,17 @@
       "source": "GitHub"
     },
     {
+      "name": "figma-include-accessibility-annotations",
+      "fullName": "eBay/figma-include-accessibility-annotations",
+      "url": "https://github.com/eBay/figma-include-accessibility-annotations",
+      "description": "Include is a tool built to make annotating for accessibility (a11y) easier—easier for designers to spec and easier for developers to understand what is required.",
+      "language": "JavaScript",
+      "stars": 103,
+      "updatedAt": "2026-12-11T18:57:41Z",
+      "detectedAt": "2026-09-22T11:48:23Z",
+      "source": "GitHub"
+    },
+    {
       "name": "ace",
       "fullName": "daisy/ace",
       "url": "https://github.com/daisy/ace",
@@ -231,17 +242,6 @@
       "stars": 102,
       "updatedAt": "2026-12-07T17:49:20Z",
       "detectedAt": "2026-09-05T10:43:01Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "figma-include-accessibility-annotations",
-      "fullName": "eBay/figma-include-accessibility-annotations",
-      "url": "https://github.com/eBay/figma-include-accessibility-annotations",
-      "description": "Include is a tool built to make annotating for accessibility (a11y) easier—easier for designers to spec and easier for developers to understand what is required.",
-      "language": "JavaScript",
-      "stars": 101,
-      "updatedAt": "2026-09-21T17:18:14Z",
-      "detectedAt": "2026-09-22T11:48:23Z",
       "source": "GitHub"
     },
     {
@@ -262,7 +262,7 @@
       "description": "Ameba Accessibility Guidelines",
       "language": "CSS",
       "stars": 83,
-      "updatedAt": "2026-12-10T20:19:30Z",
+      "updatedAt": "2026-12-11T18:15:40Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -339,7 +339,7 @@
       "description": "Our vision of mobile & web accessibility guidelines and best practices, with valid/invalid examples",
       "language": "Nunjucks",
       "stars": 69,
-      "updatedAt": "2026-12-04T10:37:49Z",
+      "updatedAt": "2026-12-11T07:18:56Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -394,7 +394,7 @@
       "description": "Oobee Desktop (formerly Purple A11y) is a customisable, automated web accessibility testing tool that allows software development teams to find and fix accessibility problems to improve persons with disabilities (PWDs) access to digital services.",
       "language": "JavaScript",
       "stars": 61,
-      "updatedAt": "2026-12-10T03:44:25Z",
+      "updatedAt": "2026-12-11T06:41:06Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -438,7 +438,7 @@
       "description": "A user-friendly automatic content accessibility checker.",
       "language": "JavaScript",
       "stars": 58,
-      "updatedAt": "2026-12-08T02:18:12Z",
+      "updatedAt": "2026-12-11T20:49:33Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -603,7 +603,7 @@
       "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
       "language": "TypeScript",
       "stars": 29,
-      "updatedAt": "2026-12-10T20:15:54Z",
+      "updatedAt": "2026-12-11T18:07:36Z",
       "detectedAt": "2026-10-30T13:08:46Z",
       "source": "GitHub"
     },
@@ -713,7 +713,7 @@
       "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
       "language": "PHP",
       "stars": 22,
-      "updatedAt": "2026-12-10T20:14:15Z",
+      "updatedAt": "2026-12-11T21:03:52Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -1037,6 +1037,17 @@
       "source": "GitHub"
     },
     {
+      "name": "voiceover-testing-with-claude",
+      "fullName": "abbott567/voiceover-testing-with-claude",
+      "url": "https://github.com/abbott567/voiceover-testing-with-claude",
+      "description": "Automated screen reader testing with Claude Code, VoiceOver, AppleScript and Gherkin",
+      "language": "HTML",
+      "stars": 6,
+      "updatedAt": "2026-10-19T10:50:22Z",
+      "detectedAt": "2026-11-28T15:40:02Z",
+      "source": "GitHub"
+    },
+    {
       "name": "setup-action",
       "fullName": "guidepup/setup-action",
       "url": "https://github.com/guidepup/setup-action",
@@ -1065,19 +1076,8 @@
       "description": "Accessibility checker that runs inside your web app in development. It outlines WCAG problems on the live page, keeps checking as you click and type, and gives coding agents the same findings from a CLI.",
       "language": "HTML",
       "stars": 5,
-      "updatedAt": "2026-12-10T20:06:57Z",
+      "updatedAt": "2026-12-11T22:55:40Z",
       "detectedAt": "2026-12-10T23:03:56Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "voiceover-testing-with-claude",
-      "fullName": "abbott567/voiceover-testing-with-claude",
-      "url": "https://github.com/abbott567/voiceover-testing-with-claude",
-      "description": "Automated screen reader testing with Claude Code, VoiceOver, AppleScript and Gherkin",
-      "language": "HTML",
-      "stars": 5,
-      "updatedAt": "2026-10-19T10:50:22Z",
-      "detectedAt": "2026-11-28T15:40:02Z",
       "source": "GitHub"
     },
     {
