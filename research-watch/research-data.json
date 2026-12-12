@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:55:27Z",
+  "updatedAt": "2026-12-12T22:43:52Z",
   "errors": [],
   "items": [
     {
@@ -279,7 +279,7 @@
       "summary": "With the development of autonomous driving technology and the sharing economy, robotaxis are expected to transform from traditional transportation tools to the future mobile Third Places. The focus is shifting from mere mobility to the enhancement of comfort, with an emphasis on delivering personalized services across diverse in-cabin scenarios. However, accessing more advanced personalized services in robotaxis may require users to disclose additional personal information, thereby creating a trade-off between the desire for personalization and concerns about privacy. Therefore, based on the privacy paradox theory and privacy calculus theory,"
     },
     {
-      "title": "Des socialisations hétérogènes dans les mondes du cheval : entre loisirs, professions et médiation [Appel clos]",
+      "title": "Des socialisations hétérogènes dans les mondes du cheval : entre loisirs, professions et médiation [Articles en cours d'expertise]",
       "url": "https://hal.science/hal-05530609v1",
       "source": "HAL",
       "type": "Publication scientifique",
@@ -1319,6 +1319,18 @@
       ],
       "keywords": [],
       "summary": "Intraoperative O-arm imaging for pedicle screw navigation or robotics is commonly utilized in the operative management of adolescent idiopathic scoliosis (AIS). Previous studies have evaluated the intraoperative patient dose secondary to O-arm image acquisition, but radiation exposure to surgical team members in pediatric spine surgery has not been described. Our study aims to quantify the amount of radiation experienced by operating room (OR) personnel during a simulated posterior spinal fusion for AIS. A phantom was utilized to simulate the torso of an adolescent patient. Four total O-arm 3-dimensional imaging scans were performed on both l"
+    },
+    {
+      "title": "The evolving role of visual artificial intelligence in medical performance assessments.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173054/",
+      "source": "The Lancet. Digital health",
+      "type": "Publication scientifique",
+      "published": "2027-01-01T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Performance assessment of health professionals is a cornerstone of ensuring that health-care providers deliver evidence-based practices and outcomes within expected performance targets. Despite the historical value of human-based assessment methods in both high-stakes and everyday procedures, these methods are time-intensive, potentially biased, and poorly scalable. Advances in visual artificial intelligence (AI) technologies, such as computer vision and machine learning, in the last decade-encompassing capabilities such as hand and instrument tracking, gesture recognition, gaze and head tracking, three-dimensional pose estimation, workflow m"
     },
     {
       "title": "L’intelligence artificielle en matière bancaire et financière à l’épreuve de la compliance",
@@ -5139,24 +5151,6 @@
       ],
       "keywords": [],
       "summary": "Pre-trained vision-language-action (VLA) models contain rich deliberative signals, yet standard inference overlooks the dynamic attention patterns that reflect their internal cross-modal reasoning process. We propose Introspective Attention Guidance (IAG), a training-free inference-time approach that unlocks these latent signals by transforming attention uncertainty into structured guidance for action refinement. We extensively evaluate IAG across diverse VLA architectures, including autoregressive and diffusion-based models, on 19 simulated and real-world robotic tasks. Crucially, both quantitative and qualitative analyses demonstrate that t"
-    },
-    {
-      "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
-      "url": "http://arxiv.org/abs/2612.11370v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-07T16:07:52Z",
-      "authors": [
-        "Yusuf Hussein",
-        "Kobe Sauwens",
-        "Tim Van hamme",
-        "Lieven Desmet"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model's output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive. We show that decision models (DMs) that share a backbone with a provider's LLM are effective surrogates for these attacks. A DM responds to natural language questions by deciding between a user-defined set of options and providing a confidence score alongside its decision at a lower cost per query than LLMs. We present a newly emerging attack vector in which a black-box attacker is able to use a DM that s"
     }
   ]
 }
