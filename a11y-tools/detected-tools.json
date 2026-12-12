@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:42:48Z",
+  "updatedAt": "2026-12-12T22:26:49Z",
   "errors": [],
   "items": [
     {
@@ -63,7 +63,7 @@
       "url": "https://github.com/IBMa/equal-access",
       "description": "IBM Equal Access Accessibility Checker contains tools to automate accessibility checking from a browser or in a continuous development/build environment",
       "language": "JavaScript",
-      "stars": 789,
+      "stars": 790,
       "updatedAt": "2026-12-11T21:05:29Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
@@ -217,7 +217,7 @@
       "url": "https://github.com/bbc/color-contrast-checker",
       "description": "An accessibility checker tool for validating the color contrast based on WCAG 2.0 and WCAG 2.1 standards.",
       "language": "JavaScript",
-      "stars": 106,
+      "stars": 107,
       "updatedAt": "2026-12-01T03:14:01Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
@@ -261,7 +261,7 @@
       "url": "https://github.com/openameba/a11y-guidelines",
       "description": "Ameba Accessibility Guidelines",
       "language": "CSS",
-      "stars": 83,
+      "stars": 84,
       "updatedAt": "2026-12-11T18:15:40Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
@@ -322,6 +322,17 @@
       "source": "GitHub"
     },
     {
+      "name": "a11y-guidelines",
+      "fullName": "Orange-OpenSource/a11y-guidelines",
+      "url": "https://github.com/Orange-OpenSource/a11y-guidelines",
+      "description": "Our vision of mobile & web accessibility guidelines and best practices, with valid/invalid examples",
+      "language": "Nunjucks",
+      "stars": 70,
+      "updatedAt": "2026-12-11T07:18:56Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
       "name": "a11y-accordion-tabs",
       "fullName": "matthiasott/a11y-accordion-tabs",
       "url": "https://github.com/matthiasott/a11y-accordion-tabs",
@@ -330,17 +341,6 @@
       "stars": 70,
       "updatedAt": "2026-11-19T06:18:25Z",
       "detectedAt": "2026-11-19T15:53:03Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "a11y-guidelines",
-      "fullName": "Orange-OpenSource/a11y-guidelines",
-      "url": "https://github.com/Orange-OpenSource/a11y-guidelines",
-      "description": "Our vision of mobile & web accessibility guidelines and best practices, with valid/invalid examples",
-      "language": "Nunjucks",
-      "stars": 69,
-      "updatedAt": "2026-12-11T07:18:56Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
     {
@@ -421,6 +421,17 @@
       "source": "GitHub"
     },
     {
+      "name": "editoria11y",
+      "fullName": "itmaybejj/editoria11y",
+      "url": "https://github.com/itmaybejj/editoria11y",
+      "description": "A user-friendly automatic content accessibility checker.",
+      "language": "JavaScript",
+      "stars": 59,
+      "updatedAt": "2026-12-12T13:42:40Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
+      "source": "GitHub"
+    },
+    {
       "name": "a11y-audit-elixir",
       "fullName": "angelikatyborska/a11y-audit-elixir",
       "url": "https://github.com/angelikatyborska/a11y-audit-elixir",
@@ -429,17 +440,6 @@
       "stars": 59,
       "updatedAt": "2026-10-27T17:14:59Z",
       "detectedAt": "2026-10-28T13:10:31Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "editoria11y",
-      "fullName": "itmaybejj/editoria11y",
-      "url": "https://github.com/itmaybejj/editoria11y",
-      "description": "A user-friendly automatic content accessibility checker.",
-      "language": "JavaScript",
-      "stars": 58,
-      "updatedAt": "2026-12-11T20:49:33Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
     {
@@ -603,7 +603,7 @@
       "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
       "language": "TypeScript",
       "stars": 29,
-      "updatedAt": "2026-12-11T18:07:36Z",
+      "updatedAt": "2026-12-12T17:38:56Z",
       "detectedAt": "2026-10-30T13:08:46Z",
       "source": "GitHub"
     },
@@ -647,7 +647,7 @@
       "description": "Web3 accessibility guidelines (W3AG): WCAG-style success criteria for crypto wallets, transaction signing and DeFi UIs, with React components and the w3ag-audit CLI that scans React and TypeScript code for a11y violations.",
       "language": "TypeScript",
       "stars": 26,
-      "updatedAt": "2026-12-10T08:45:02Z",
+      "updatedAt": "2026-12-12T21:50:45Z",
       "detectedAt": "2026-12-10T23:03:56Z",
       "source": "GitHub"
     },
@@ -1076,7 +1076,7 @@
       "description": "Accessibility checker that runs inside your web app in development. It outlines WCAG problems on the live page, keeps checking as you click and type, and gives coding agents the same findings from a CLI.",
       "language": "HTML",
       "stars": 5,
-      "updatedAt": "2026-12-11T22:55:40Z",
+      "updatedAt": "2026-12-12T11:37:05Z",
       "detectedAt": "2026-12-10T23:03:56Z",
       "source": "GitHub"
     },
