@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:43:52Z",
+  "updatedAt": "2026-12-13T22:15:46Z",
   "errors": [],
   "items": [
     {
@@ -106,6 +106,18 @@
         "Biomechanics"
       ],
       "summary": "Background Understanding how the musculoskeletal and nervous systems maintain balance during walking remains challenging. Instability is difficult to quantify in real-life settings and no fully developed wearable system is currently available to measure it outside the laboratory. Treadmills provide a safe, compact, standardized solution to generate surrogate slips and trips, enabling precise and repeatable measurements. Accurate assessment is critical for identifying at-risk of falls populations and evaluating rehabilitation. Objective To this aim, we tested a 3D dynamic criterion – the dynamic instability vector (DIV), which norm (DIVnorm) q"
+    },
+    {
+      "title": "Les défis éthiques de l'intelligence artificielle au musée : le management au centre de l'expérience du visiteur",
+      "url": "https://hal.science/hal-05907048v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2027-01-21T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": ""
     },
     {
       "title": "L'IA va-t-elle remplacer les médecins ? Ce que la sociologie peut nous apprendre",
@@ -5132,25 +5144,6 @@
       ],
       "keywords": [],
       "summary": "Using natural language to drive data analysis is an old idea, but large language models (LLMs) have made it suddenly ubiquitous. A widely observed and concerning workflow has users upload a dataset to ChatGPT and ask for an analysis; the model generates and executes code on a remote virtual machine, producing results that are difficult to verify, difficult to reproduce, and incompatible with data-privacy requirements. This paper presents a different approach: chat-first data analytics. It rests on three principles: First, interpretation and computation are separate. Second, methods are pre-validated, not generated. Third, only metadata and ag"
-    },
-    {
-      "title": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
-      "url": "http://arxiv.org/abs/2612.11385v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-07T16:13:45Z",
-      "authors": [
-        "Yanzhuo Fu",
-        "Yilin Gao",
-        "Xinyi Liu",
-        "Shiyi Mu",
-        "Shugong Xu"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Pre-trained vision-language-action (VLA) models contain rich deliberative signals, yet standard inference overlooks the dynamic attention patterns that reflect their internal cross-modal reasoning process. We propose Introspective Attention Guidance (IAG), a training-free inference-time approach that unlocks these latent signals by transforming attention uncertainty into structured guidance for action refinement. We extensively evaluate IAG across diverse VLA architectures, including autoregressive and diffusion-based models, on 19 simulated and real-world robotic tasks. Crucially, both quantitative and qualitative analyses demonstrate that t"
     }
   ]
 }
