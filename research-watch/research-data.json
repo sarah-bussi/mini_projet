@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:46:25Z",
+  "updatedAt": "2026-12-18T13:22:28Z",
   "errors": [],
   "items": [
     {
@@ -1406,6 +1406,1096 @@
       ],
       "keywords": [],
       "summary": "Reducing the number of electroencephalography (EEG) electrodes is attractive because it can simplify signal acquisition setup in brain-computer interface applications, but aggressive channel reduction can substantially reduce spatial information and limit the ability to capture time-varying EEG patterns associated with cognitive tasks such as inner speech. This study investigates a two-channel, subject-dependent framework for four-class inner-speech EEG classification using a time-frequency feature representation motivated by the inter-channel ratio principle of Time-frequency Ratio of Mixtures (TIFROM). Two EEG channels located over left fro"
+    },
+    {
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "url": "http://arxiv.org/abs/2612.29441v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:59:45Z",
+      "authors": [
+        "Yiwei Lyu",
+        "Stefano Ambrogio",
+        "Ziyun Li",
+        "Anxhelo Diko",
+        "Honglak Lee",
+        "Todd C. Hollon",
+        "Chiao Liu",
+        "Barbara De Salvo"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of "
+    },
+    {
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "url": "http://arxiv.org/abs/2612.29411v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:56:28Z",
+      "authors": [
+        "Tian Gao",
+        "Zhengxu Yan",
+        "Anubha Mahajan",
+        "Rohan Tan Bhowmik",
+        "Joey Hejna",
+        "Dorsa Sadigh",
+        "Chelsea Finn"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observatio"
+    },
+    {
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "url": "http://arxiv.org/abs/2612.29398v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:52:19Z",
+      "authors": [
+        "Matthew Gombolay"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's join"
+    },
+    {
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "url": "http://arxiv.org/abs/2612.29391v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:50:48Z",
+      "authors": [
+        "Sai T. Reddy",
+        "Evangelos Stamkopoulos",
+        "Théo Schifferli",
+        "Thomas Bikias"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational thermodynamics and prescribing Thermodynamic Language Models (TLMs) for pairwise (two-body) semantic specificity. Here we report codeTLM, coupling a frozen LLM (Qwen2.5-Coder-7B) with 40.2M "
+    },
+    {
+      "title": "WAMology: What Matters in World Action Modeling",
+      "url": "http://arxiv.org/abs/2612.29375v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:47:30Z",
+      "authors": [
+        "Elie Aljalbout",
+        "Moritz Reuss",
+        "Alperen Degirmenci",
+        "Jenai Xuning Yang",
+        "Yashraj Narang",
+        "Fabio Ramos"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the "
+    },
+    {
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "url": "http://arxiv.org/abs/2612.29351v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:38:59Z",
+      "authors": [
+        "Yan Huang",
+        "Linqing Zhong",
+        "Yang Zhao",
+        "Yingqiao Wang",
+        "Xinyue Zhang",
+        "Yuan Xu",
+        "Ziyu Xiong",
+        "Jing Wu"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw recordings into a comprehensive training corpus spannin"
+    },
+    {
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "url": "http://arxiv.org/abs/2612.29342v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:34:37Z",
+      "authors": [
+        "Hao Chen",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Daquan Zhou"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a"
+    },
+    {
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "url": "http://arxiv.org/abs/2612.29337v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:32:06Z",
+      "authors": [
+        "Erwin Coumans",
+        "Eric Heiden",
+        "Stan Birchfield"
+      ],
+      "domains": [
+        "Aides techniques"
+      ],
+      "keywords": [],
+      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translat"
+    },
+    {
+      "title": "Flow Policy Optimization with Steerable Editing",
+      "url": "http://arxiv.org/abs/2612.29330v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:29:03Z",
+      "authors": [
+        "Wenkai Guo",
+        "Ziwei Wang"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation. Prior methods tilt the flow toward high-value actions or edit its samples, yet an action with low current value is still worth generating if an edit moves it into a high-value region. We introduce Steerable Flow Editing (SFEdit), which accounts for this by deriving both the tilt and the edit from a single proximal policy-improvement objective. A Wasserstein-smoothed KL regularizer yields an exact tilt-transport factorization: the flow favors acti"
+    },
+    {
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "url": "http://arxiv.org/abs/2612.29325v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:25:04Z",
+      "authors": [
+        "Abhimanyu Hans",
+        "Octavian Suciu",
+        "Kassem Fawaz",
+        "Tom Goldstein",
+        "Eugene Bagdasarian",
+        "Adrià Gascón"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize"
+    },
+    {
+      "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+      "url": "http://arxiv.org/abs/2612.29296v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T18:11:38Z",
+      "authors": [
+        "Tianyi Yu",
+        "Lilin Wang"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tuple record, decouples computational identity from qualification authority via orthogonal cryptographic hashes, and enforces deployment selection and rollback gating. Across 1,753 frozen programs and 1,358,528 simulated robot-arm replays, catalogue filtering alone left only 1 of 1,824 targets uninterrupted across five generations despite 246 passes at"
+    },
+    {
+      "title": "DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training",
+      "url": "http://arxiv.org/abs/2612.29272v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:58:32Z",
+      "authors": [
+        "Long Yang",
+        "Xiaohang Shi",
+        "Xianchi Deng",
+        "Chao Wang",
+        "Siyu Zhang",
+        "Biao Wang",
+        "Zhiyu Duan",
+        "Ze Yu"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Obtaining high-performance, deployable robot policies from real-world interaction remains costly in time, computation, and human effort. We present DexLoop, an asynchronous edge-cloud infrastructure for efficient real-robot policy post-training. DexLoop decouples robot execution from cloud-side learning, enabling asynchronous real-world interaction and policy improvement. In single-task evaluations on Dexmal Mirror robots, policies post-trained with DexLoop achieve 95.0% average autonomous success on 10 tasks from RoboChallenge Table30 V2 and 93.1% across 16 challenging manipulation tasks spanning long-horizon, deformable-object, contact-rich"
+    },
+    {
+      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+      "url": "http://arxiv.org/abs/2612.29267v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:57:48Z",
+      "authors": [
+        "Chuye Hong",
+        "Qiayuan Liao",
+        "Koushil Sreenath"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation throu"
+    },
+    {
+      "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+      "url": "http://arxiv.org/abs/2612.29261v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:55:10Z",
+      "authors": [
+        "Albert J. Zhai",
+        "Huang Huang",
+        "Yide Shentu",
+        "Philipp Wu"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "World models enable robots to predict the dynamics of their environment, opening up new avenues for policy improvement and evaluation. One of the most important drivers for the accuracy of a world model is its training data -- a robust dynamics model requires training data that covers a diverse spectrum of physical interactions. A viable method for acquiring such training data is collecting exploratory \"play\" data through teleoperation. However, this is a costly approach due to the human labor required. In this work, we investigate the possibility of learning an autonomous play policy from a small amount of human-teleoperated play, using mode"
+    },
+    {
+      "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+      "url": "http://arxiv.org/abs/2612.29242v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:46:41Z",
+      "authors": [
+        "Shovon Paul",
+        "Xiali Hei"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "A deployed text-to-image diffusion model exposes generated images while keeping its fine-tuning procedure hidden. Training choices such as LoRA rank and scaling, learning rate, batch size, and training steps therefore appear inaccessible to a black-box user. We show that generated images can nevertheless reveal these choices. We present the first systematic study of whether fine-tuning hyperparameters of text-to-image diffusion models can be inferred from generated images alone. Given only black-box query access, we probe a target model with a fixed set of prompts and summarize its generations into a behavioral fingerprint using semantic, per"
+    },
+    {
+      "title": "Distribution-Based Synthetic Responses Support Psychometric Item Pretesting",
+      "url": "http://arxiv.org/abs/2612.29211v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:28:59Z",
+      "authors": [
+        "Joe Watson",
+        "Cosima Fröhner",
+        "Patrick Müller",
+        "Christoph Kern",
+        "David Stillwell",
+        "Luning Sun"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Item pretesting poses a key bottleneck in psychometric test development, with the estimation of item parameters often demanding large, expensive human samples. We propose a new prompting approach, which obtains distributions of plausible responses to closed-format (Likert-type) items for hypothetical respondents and samples from these distributions to produce data suitable for item response theory calibration and automated test assembly. In Study 1, we systematically evaluated different large language models (LLMs) and prompting choices for generating synthetic response data to an Extraversion scale. Monte Carlo simulations revealed substanti"
+    },
+    {
+      "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+      "url": "http://arxiv.org/abs/2612.29210v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:28:45Z",
+      "authors": [
+        "Jiawei Wang",
+        "Shenghao Wang",
+        "Zexin Huang",
+        "Peijie Ye",
+        "Chuanqi Wang",
+        "Qiwei Ma",
+        "Quanlin Chen",
+        "Zheqi Lv"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references. However, these methods decide from evidence that is fixed in advance. They cannot reason over image, DNA, and taxonomic text evidence jointly or acquire further evidence when a known or an undescribed species closely resembles its known relatives. To address this limi"
+    },
+    {
+      "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "url": "http://arxiv.org/abs/2612.29191v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:21:22Z",
+      "authors": [
+        "Jai Bardhan",
+        "Elizaveta Isianova",
+        "Josef Sivic",
+        "Vladimir Petrik"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation. First, we introduce DualWM, a video diffusion world model that also predicts the features of a vision foundation model (DINOv2) in its first denoising step, from the past frames and the candidate actions alone. These features capture the content"
+    },
+    {
+      "title": "AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction",
+      "url": "http://arxiv.org/abs/2612.29152v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:05:22Z",
+      "authors": [
+        "Zirui Zhang",
+        "Litao Liu",
+        "Zilin Yuan",
+        "Jingjin Yu",
+        "Lijun Yu",
+        "Chengzhi Mao"
+      ],
+      "domains": [
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens. We introduce AutoFlow, a framework for next-vector prediction in autoregressive foundation models. Our key idea is to equip a language model with a conditional normalizing flow head that predicts the next continuous vector while leaving the autoregressive backbone unchanged. We find that this simple formulation better connects generation and understanding than diffusion-based alter"
+    },
+    {
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "url": "http://arxiv.org/abs/2612.29141v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T17:01:13Z",
+      "authors": [
+        "Siyuan Yang",
+        "Ping He",
+        "Soheil Kolouri",
+        "Zhengzhong Tu"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive. We introduce Spec-WAM, a training-free speculative inference framework in which the pretrained WAM verifies video and action states drafted before they are needed. Across control decisions, the same pretrained WAM drafts the next video-action trajectory while the robot executes its current action chunk; when the real observatio"
+    },
+    {
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "url": "http://arxiv.org/abs/2612.29127v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:51:58Z",
+      "authors": [
+        "Samuel Thio",
+        "David Tang",
+        "Gordon Forbes",
+        "James Roberts",
+        "Joseph Mayhew",
+        "Armaan Wallia",
+        "Titus Murphy",
+        "Justin Healy"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guid"
+    },
+    {
+      "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+      "url": "http://arxiv.org/abs/2612.29125v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:51:08Z",
+      "authors": [
+        "Mahadi Hasan",
+        "Anamul Hoque Emtiaj",
+        "Xiayan Ji",
+        "Wenxi Wang"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying these kernels requires models of their single-precision arithmetic and parallel execution. Moreover, agents may bypass proof obligations, and compiled kernels may deviate from the modeled beh"
+    },
+    {
+      "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "url": "http://arxiv.org/abs/2612.29121v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:48:43Z",
+      "authors": [
+        "Lorenzo Calisti",
+        "Leonardo Bigelli",
+        "Emanuele Lattanzi"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human Activity Recognition (HAR). Three Claude models (Haiku, Sonnet and Opus) are instructed to assign the weights and biases of a fixed, zero-initialized one-dimensional convolutional neural network on four public datasets, following a progressive protocol in which the available information increases from domain knowledge alone to aggregate evaluation feedback"
+    },
+    {
+      "title": "Quantifying Modality Contribution in Continuous User Memory",
+      "url": "http://arxiv.org/abs/2612.29118v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:48:13Z",
+      "authors": [
+        "Yurii Laba",
+        "Kyrylo Yemets",
+        "Viktor Zozulia",
+        "Yana Kurliak",
+        "Mariya Hirna"
+      ],
+      "domains": [
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing meaningful updates or recurring behavior. Our work quantifies how different modalities contribute to persistent memory representations and proposes methods for consolidating complementary modality-specific information into a compact and compute-efficie"
+    },
+    {
+      "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+      "url": "http://arxiv.org/abs/2612.29117v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:48:03Z",
+      "authors": [
+        "Vivien van Veldhuizen",
+        "Tim Veenboer",
+        "Eric Marcus",
+        "George Yiasemis",
+        "Luuk Balkenende",
+        "Ritse M. Mann",
+        "Jonas Teuwen",
+        "Kevin B. W. Groot Lipman"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen representations in a unified benchmark of five dat"
+    },
+    {
+      "title": "Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes",
+      "url": "http://arxiv.org/abs/2612.29101v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:40:23Z",
+      "authors": [
+        "Tilman Burghoff",
+        "Christoph Scherer",
+        "Marc Toussaint",
+        "Wolfgang Hönig"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Non-prehensile mobile manipulation is challenging, especially with non-holonomic robots. We plan motions for a team of differential drive robots to push an object in environments cluttered with obstacles. A central insight is that for fixed robot positions, the system kinematically behaves like a swerve-steering car, where each robot acts as a wheel and the robots' headings determine the center of rotation. Unlike a car, however, the robots can reposition themselves around the object. While this costs time, it enables sharper turns. A planner therefore has to decide when to push using an existing configuration and when to reconfigure. We prop"
+    },
+    {
+      "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
+      "url": "http://arxiv.org/abs/2612.29100v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:39:46Z",
+      "authors": [
+        "Mackenzie Jorgensen",
+        "Nneoma Ogbonna",
+        "Miri Zilka",
+        "Muffy Calder",
+        "Marion Oswald"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Police forces within England and Wales are building and procuring language-based artificial intelligence (AI) systems at pace, aiming for productivity gains. Inaccurate outputs from these AI systems can have negative real-world effects, damaging the model of policing-by-consent. Current automatic speech recognition (ASR) and large language model (LLM) evaluations do not map well to the complex policing domain, with cascading effects across the justice system. Police want to build evaluation frameworks that can provide insights into whether language-based AI systems are ``fit for purpose\". We convened a multi-stakeholder 1.5 day workshop in No"
+    },
+    {
+      "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+      "url": "http://arxiv.org/abs/2612.29099v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:39:39Z",
+      "authors": [
+        "Baorui Ma",
+        "Qihao Sun",
+        "Jiahui Yang",
+        "Zhiqiang Wang",
+        "Zheyuan Jiang",
+        "Chen Yu"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects. Our analysis of released agents places the bottleneck in execution rather than reasoning, as these per-task priors prove critical not over long horizons but in fine-grained contact and part mating, where most agents fail. This failure stems from encoding policies as code while leaving the physical environment unmodeled. Wit"
+    },
+    {
+      "title": "Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms",
+      "url": "http://arxiv.org/abs/2612.29082v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:33:14Z",
+      "authors": [
+        "Sagar Uprety",
+        "Amit Kumar Jaiswal",
+        "Prayag Tiwari",
+        "Haiming Liu",
+        "Dawei Song"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects: cases where a judgement changes when the same information is presented in a different order. A model whose behaviour matches a human order effect may be computing something like the human mechanism, or may simply be exhibiting a generic order effect unrelated to it. We examine two independent paradigms: Tversky and Gati's similarity judgements, where human ratings shift when the two items being compared are swapped, and a jury decision-making task, where the same defence evidence raises or lowe"
+    },
+    {
+      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+      "url": "http://arxiv.org/abs/2612.29081v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:29:48Z",
+      "authors": [
+        "Hao Zhou",
+        "Yan Xin",
+        "Mandar Kulkarni",
+        "William Xia",
+        "Eyong Kim",
+        "Jianzhong",
+        "Zhang"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional training and interaction. A practical observation is that many real-world agents operate repeatedly within bounded workflow domains, naturally accumulating execution histories over time. Motivated by this setting, we take a decision-centric view and define memory value by its query-conditioned contribution to downstream task utility. Based on this defin"
+    },
+    {
+      "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+      "url": "http://arxiv.org/abs/2612.29076v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:27:36Z",
+      "authors": [
+        "Wenxuan Li",
+        "Shuo Zhang",
+        "Jialei Fan",
+        "Geng Hong",
+        "Mi Wen",
+        "Hui Xue",
+        "Mi Zhang",
+        "Min Yang"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Large language model assistants increasingly process system instructions alongside lower-trust requests and data. When instructions conflict, wording alone is unreliable: the same request can be authorized, quoted as data, or actively redirecting the task. The final response shows which behavior won but not whether the losing instruction was discarded. A small perturbation in decoding offered a clue: the response switched from the system-specified task to a lower-priority request, exposing both as behaviorally available. We call this phenomenon Instruction Competition and use controlled competitions to rank each model's attention routes by ho"
+    },
+    {
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "http://arxiv.org/abs/2612.29072v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:26:37Z",
+      "authors": [
+        "Zigeng Chen",
+        "Zhenxiong Tan",
+        "Ruonan Yu",
+        "Xinchao Wang"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into "
+    },
+    {
+      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+      "url": "http://arxiv.org/abs/2612.29055v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:18:22Z",
+      "authors": [
+        "Haozhe Jia",
+        "Yufan Zhou",
+        "Chunlin Peng",
+        "Youcheng Fan",
+        "Yuan Zhang",
+        "Boyu Yue",
+        "Haofei Lu",
+        "Chenghuai Lin"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adaptation), which improves existing trackers from minutes of real experience without repeated simulator tuning. Our key idea is to retain dynamics knowledge acquired across humanoid embodiments as a reusable adaptation prior. URA builds on a privilege-free World-Action-Value (WAV) transformer pretrained across 61 humanoids to infer dynamics from proprioceptive history and robot physical descriptors. Limited real rollouts calibrate its world model, and differentiable imagined rollouts improve both "
+    },
+    {
+      "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+      "url": "http://arxiv.org/abs/2612.29047v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:15:17Z",
+      "authors": [
+        "Raghavasimhan Sankaranarayanan",
+        "Mohammad Hadi Masoudi",
+        "Justin Fordeck",
+        "Paul Stuart",
+        "Nicholas Ahn",
+        "Jiyoung Noh",
+        "Jan Heibeyn",
+        "Seokhwan Jeong"
+      ],
+      "domains": [
+        "Robotique sociale & HRI"
+      ],
+      "keywords": [],
+      "summary": "The Sterile Processing Department (SPD) is one of the most critical yet persistently under-automated components of hospital operations, responsible for reprocessing reusable surgical instruments. While robotics and automation have become deeply integrated into operating rooms, their adoption within the SPD remains limited, despite the growing demands for efficiency, workload reduction, and safety. This gap is reinforced by the historical undervaluation of the SPD labor, which has limited visibility, investment, and technological adoption. This paper presents a narrative review of robotics and automation relevant to sterile processing, coverin"
+    },
+    {
+      "title": "Modelling Templates: an open, object-oriented modelling language for engineers and agents",
+      "url": "http://arxiv.org/abs/2612.29043v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:14:40Z",
+      "authors": [
+        "Mehdi Tarkian"
+      ],
+      "domains": [
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapter to a model it cannot fully read. Agent harnesses, in which language models carry out engineering tasks through tools, are likely to become the next integration layer, and on closed models they only add adapters. This paper argues that the model description must change and introduces Modelling Templates (.mt), an open, object-oriented modelling la"
+    },
+    {
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "url": "http://arxiv.org/abs/2612.29037v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:11:43Z",
+      "authors": [
+        "Yuanhao Guo",
+        "Junhao Tan",
+        "Hejun Zhang",
+        "Boxuan Dong",
+        "Bin Xiao",
+        "Junyi Hu",
+        "Zhenxiong Tan",
+        "Weihao Yu"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation m"
+    },
+    {
+      "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
+      "url": "http://arxiv.org/abs/2612.29021v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:03:49Z",
+      "authors": [
+        "Zhuotao Lian",
+        "Weiyu Wang",
+        "Toru Nakanishi",
+        "Teruaki Kitasuka",
+        "Chunhua Su"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessment outcomes are expected to reflect semantic content alone. In this paper, we investigate whether LLM-based evaluators remain consistent when inputs convey identical meaning but differ in stylistic presentation. Using a controlled ranking task in which candidate profiles are expressed in neutral, polite, and assertive tones, we introduce prompt-level control strategies to regulate evaluator behavior and measure ranking stability across models. Our results reveal a consistent "
+    },
+    {
+      "title": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+      "url": "http://arxiv.org/abs/2612.29012v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T16:01:21Z",
+      "authors": [
+        "Leonardo Pampaloni",
+        "Andreas Møgelmose"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Most stereo estimators used in robot-assisted endoscopic surgery process each frame independently, and their predictions can fluctuate under specularities, weak texture, tissue deformation, tool occlusion, and camera motion. Existing video-stereo methods address this instability by coupling temporal reasoning to a specific estimator. We ask whether a single causal refiner can instead be trained once and transferred unchanged across heterogeneous frozen estimators. We present TETHER, a 154,874-parameter causal plug-and-play refiner that uses only a frozen estimator's disparity and shared motion evidence to predict a per-pixel mixing weight tha"
+    },
+    {
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "url": "http://arxiv.org/abs/2612.28983v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:52:42Z",
+      "authors": [
+        "Shilong Zou",
+        "Qinghua Xing",
+        "Guoze Sun",
+        "Shilin Zhang",
+        "Zeyuan Ding",
+        "Yi Zhang",
+        "Yuhang Huang",
+        "Lingfeng Tan"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them from localized manipulation to open-world settings requires composable control, learning from heterogeneous supervision, and persistent scene context. We introduce Pelican-Sim 2.0, a unified world model simulator that predicts the visual consequences of specified actions or instructions across navigation, autonomous driving, robotic manipulation, and m"
+    },
+    {
+      "title": "Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation",
+      "url": "http://arxiv.org/abs/2612.28982v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:52:32Z",
+      "authors": [
+        "Chaoyue Fei",
+        "Hafsa Nouhi",
+        "Gaoyuan Liu",
+        "Tom Lefebvre",
+        "Bram Vanderborght",
+        "Frederik Ostyn",
+        "Guillaume Crevecoeur",
+        "Greet Van de Perre"
+      ],
+      "domains": [
+        "Robotique sociale & HRI"
+      ],
+      "keywords": [],
+      "summary": "Reflected mass is widely used to assess collision severity in physical human-robot interaction. Mean reflected mass (MRM) summarizes this quantity by averaging over the full three-dimensional translational space. In rank-deficient or constrained settings, however, unreachable or task-irrelevant directions can dominate this average, and unbounded reflected mass causes MRM to diverge. We propose generalized mean reflected mass (GMRM), a dimension-adaptive metric that averages reflected mass over the reachable or task-specified subspace; it recovers MRM in full-rank three-dimensional task spaces and admits closed-form expressions for one- and tw"
+    },
+    {
+      "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+      "url": "http://arxiv.org/abs/2612.28978v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:51:15Z",
+      "authors": [
+        "Linqi Han",
+        "Yifu Yuan",
+        "Yaoting Huang",
+        "Shuoheng Zhang",
+        "Xianze Yao",
+        "Jiarui He",
+        "Chengwen Li",
+        "Pengyi Li"
+      ],
+      "domains": [
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact. It unifies visual, force/torque, and action interfaces with matched demonstrations, training budgets, and evaluation. We compare force encoding and fusion architectures and study the role of force history. On four representative tasks, force-aware mixture-of-experts fusion yields the hi"
+    },
+    {
+      "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+      "url": "http://arxiv.org/abs/2612.28958v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:43:42Z",
+      "authors": [
+        "Difang Huang",
+        "Shuo Jiang",
+        "Boyao Wu",
+        "Xiaoyue Xu"
+      ],
+      "domains": [
+        "IA & LLM",
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices, while independent hosts serve open-weight models at cost. A subsidy leaves a constrained developer's models unchanged until it covers the gap between the price of additional compute and its value to the developer. Market data do not reveal this gap, because developers that differ only in it choose the same models and prices and respond identically t"
+    },
+    {
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "url": "http://arxiv.org/abs/2612.28948v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:38:24Z",
+      "authors": [
+        "Shihao Xu",
+        "Mingcong Zuo",
+        "Xinying Zhang",
+        "Zhenlin Zhang",
+        "Jiani Cheng",
+        "Wenbo Wang",
+        "Weiling Chen",
+        "Yuqi Zhang"
+      ],
+      "domains": [
+        "IA & LLM",
+        "Rééducation"
+      ],
+      "keywords": [],
+      "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a mul"
+    },
+    {
+      "title": "Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness",
+      "url": "http://arxiv.org/abs/2612.28946v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:36:47Z",
+      "authors": [
+        "Jimmy Z. Di",
+        "Seongheon Park",
+        "Gavin Brown",
+        "Sharon Li"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregressive LLMs, yet hallucination in DLMs remains underexplored, with limited understanding of how factual errors emerge during the remasking process. Existing DLM-specific detectors exploit denoising trajectories through supervised models over selected sub-traces or structured token interactions, introducing additional training and trajectory modeling. In this work, we first identify an early factual commitment phenomenon in LLaDA, where factual responses tend to reveal answer-defining information earlier than hallucinated responses. This suggests"
+    },
+    {
+      "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+      "url": "http://arxiv.org/abs/2612.28923v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:29:04Z",
+      "authors": [
+        "Jooyoung Bae",
+        "Kyung-Rok Rho",
+        "Chaeyoung Lee",
+        "Seong-Woo Kim"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Human motion capture datasets, long used in computer graphics and animation, are now essential resources for humanoid robot learning. By retargeting human motions to robots and training them to track these motions, humanoid robots can perform diverse, natural human-like movements, including locomotion, sports, and object interaction. Motion capture datasets have recently also been released to support humanoid robot learning. However, existing human motion datasets primarily focus on whole-body motion and cover only a limited range of motion categories. We present MOTIF, a language-annotated motion capture dataset with integrated finger motion"
+    },
+    {
+      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+      "url": "http://arxiv.org/abs/2612.28888v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:13:11Z",
+      "authors": [
+        "Xuyang Zheng",
+        "Zhonghao Jiang",
+        "Zhongxin Liu",
+        "Tao Jiang",
+        "Jianfeng Chen",
+        "Shuiguang Deng"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories. However, as code repositories continuously evolve, accumulated knowledge may become outdated or even mislead agents on new tasks, making it necessary for knowledge to evolve alongside the repository. Existing knowledge self-evolution methods typically update knowledge based on its current state and newly acquired experience, overlooking both the history of successive updates and the scope within which knowledge remains applicab"
+    },
+    {
+      "title": "Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge",
+      "url": "http://arxiv.org/abs/2612.28887v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:12:37Z",
+      "authors": [
+        "Fabricio Jailson Barth",
+        "Diego Pavan Soler",
+        "Rafael Corsi Ferrão"
+      ],
+      "domains": [
+        "IA & LLM",
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "Teaching search algorithms through physical robots can help students connect AI concepts to real-world applications, but introducing robotics middleware such as ROS 2 often shifts the learning focus from AI to software integration. This paper presents and evaluates a path-planning activity for undergraduate Artificial Intelligence courses that enables students to experience realistic robotic navigation while avoiding the complexity of robotics middleware. Students implement an $A^{*}$ based path planner through a single Python interface integrated with an instructor-maintained ROS 2 infrastructure, allowing them to address authentic path-plan"
+    },
+    {
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "url": "http://arxiv.org/abs/2612.28879v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T15:07:48Z",
+      "authors": [
+        "Zidong Wang",
+        "Bolun Wang",
+        "Zile Wang",
+        "Runjia Qian",
+        "Guanjie Chen",
+        "Fan Xie",
+        "Xiaoyang Tang",
+        "Yaokun Li"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points "
+    },
+    {
+      "title": "Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions",
+      "url": "http://arxiv.org/abs/2612.28861v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:59:03Z",
+      "authors": [
+        "Andrea Pupa",
+        "Dario Onfiani",
+        "Cristian Secchi"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Regulating the pose of a robot, i.e. its position and orientation, is one of the most common tasks in robotics. However, the error between two orientations is a frequent source of confusion and of implementation errors, since rotations do not form a vector space. Moreover, several orientation errors, based on Euler angles, rotation matrices or quaternions, are often used interchangeably, and position and orientation errors are typically stacked into a single vector, while dual quaternions lead to a coupled error. This work presents a tutorial for roboticists that derives the pose error from a single geometric principle: the error coincides in"
+    },
+    {
+      "title": "Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning",
+      "url": "http://arxiv.org/abs/2612.28852v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:56:37Z",
+      "authors": [
+        "Zhenyu Gao",
+        "Yuanchang Liu",
+        "Cunjia Liu",
+        "Yunda Yan"
+      ],
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Robots often need to complete tasks as quickly as possible while respecting physical constraints. Several variants of model predictive path integral (MPPI) control encourage faster task completion indirectly by rewarding progress over a fixed time horizon. To optimise the time horizon explicitly, we propose Time-Optimal MPPI (TO-MPPI), a flexible extension to existing MPPI methods that introduces only one additional continuous decision variable. By jointly sampling the control sequence and the prediction timestep, TO-MPPI allows rollouts within the same update to span different time horizons while keeping the number of prediction steps fixed."
+    },
+    {
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "http://arxiv.org/abs/2612.28817v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:40:56Z",
+      "authors": [
+        "Haoyuan Chen",
+        "Shuo Liang",
+        "Hexin Wang",
+        "Yixing Ma",
+        "Zhongjie Lao",
+        "Hongzhan Lin",
+        "Enqiao Lu",
+        "Guangyang Wu"
+      ],
+      "domains": [
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas"
+    },
+    {
+      "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+      "url": "http://arxiv.org/abs/2612.28804v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:36:32Z",
+      "authors": [
+        "Zinan Liu",
+        "Zhaolin Men",
+        "Chengbo Yan",
+        "Qiutian Li",
+        "Yawei Li",
+        "Cheston Tan",
+        "Lin Wang"
+      ],
+      "domains": [
+        "Robotique sociale & HRI"
+      ],
+      "keywords": [],
+      "summary": "World-action models (WAMs) enable robots to anticipate action outcomes but typically process closed-loop feedback in independent steps. This necessitates repeated image encoding and trajectory optimization, making frequent correction computationally expensive. By contrast, biological sensorimotor control efficiently combines sensory coding with internal prediction for adaptive behavior. Inspired by this, we propose SpikeWAM, a novel spiking world-action model for efficient goal-reaching under tight computational budgets. Our key idea is a coupled spiking forward-inverse architecture, where a goal-conditioned inverse module proposes an initial"
+    },
+    {
+      "title": "Discourse-Level Watermarking using Rhetorical Structure Theory",
+      "url": "http://arxiv.org/abs/2612.28797v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:34:29Z",
+      "authors": [
+        "Charlie McMichael",
+        "Dmitri Roussinov",
+        "Serge Sharoff"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Large language model (LLM) generated text is increasingly difficult to distinguish from human writing. However, many existing text watermarking schemes remain vulnerable to paraphrasing and other meaning-preserving transformations. To address this limitation, we propose, to the best of our knowledge, the first discourse-level watermarking framework grounded in Rhetorical Structure Theory (RST). Rather than relying on lexical choices, our approach exploits rhetorical relations and their hierarchical organisation as a carrier of watermarking signals. We realise the approach as a prompt-based, black-box pipeline that requires no access to model "
+    },
+    {
+      "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
+      "url": "http://arxiv.org/abs/2612.28786v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:30:04Z",
+      "authors": [
+        "FeiYu Wu",
+        "Xu Zheng",
+        "YiMing Dai",
+        "Zhuocheng Wang",
+        "Hui Li"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, and trigger neural classifiers. We present KeySpec, a dual-key covert channel compiled into plain FP16/BF16 weights with zero hooks. KeySpec separates sender authorization ($κ_{\\mathrm{tx}}$) from blind spectral decoding ($κ_{\\mathrm{rx}}$), freezes middle-layer MLPs as a parameter-parsimonious partition, and trains rank-8 middle attention to relay R"
+    },
+    {
+      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+      "url": "http://arxiv.org/abs/2612.28783v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:29:36Z",
+      "authors": [
+        "Qinglin Zeng",
+        "Jusheng Zhang",
+        "Luozhang Xu",
+        "Jiangqi Huang",
+        "Ningyuan Liu",
+        "Jin Jiang",
+        "Wenhao Wang",
+        "Keze Wang"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intuition: passing continuous state preserves information that text serialization discards, so it should escape the information bottleneck of language. We ask whether, under matched configurations, latent communication actually buys accuracy. We answer with a reusable diagnostic, Latent Channel Utility (LCU), which reads three probes "
+    },
+    {
+      "title": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization",
+      "url": "http://arxiv.org/abs/2612.28760v1",
+      "source": "arXiv",
+      "type": "Preprint",
+      "published": "2026-12-17T14:18:52Z",
+      "authors": [
+        "Grzegorz Chodak",
+        "Kamil Adamczewski",
+        "Wiktoria Mieleszczenko-Kowszewicz",
+        "Tomasz Kajdanowicz",
+        "Jan Kocoń",
+        "Maciej Piasecki",
+        "Przemysław Kazienko"
+      ],
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "The rapid adoption of large language models (LLMs) has created new opportunities for AI-enabled services while raising important concerns about their economic sustainability. As competition intensifies and deployment costs remain substantial, providers must develop monetization strategies that generate sustainable revenues while maintaining user engagement. Advertising offers an opportunity to subsidize user access and diversify revenues beyond subscriptions and usage-based pricing. This study examines advertising-based monetization in LLM ecosystems from a revenue management perspective. It makes three contributions. First, it develops a tax"
     },
     {
       "title": "L’intelligence artificielle en matière bancaire et financière à l’épreuve de la compliance",
@@ -3888,6 +4978,25 @@
       "summary": "Ce numéro de podcast éducatif à destination des étudiants en pharmacie présente des travaux de recherche en sciences de l’information et de la communication consacrés aux usages de l’intelligence artificielle (IA), et plus particulièrement de l’IA générative, par les professionnels de santé, dans le domaine de l’allergologie. Il s’appuie sur une enquête nationale par questionnaire. Les résultats mettent en évidence un usage répandu et fréquent des outils d’IA dans les pratiques professionnelles, principalement pour la recherche clinique et scientifique, la veille informationnelle, la formation et certaines activités cliniques. Les professionn"
     },
     {
+      "title": "L'intelligence artificielle et la recherche en SHS : enjeux, usages et perspectives",
+      "url": "https://hal.science/hal-05914875v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-15T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "IA",
+        "Histoire",
+        "Histoire de l'art",
+        "Musicologie",
+        "IA frugale",
+        "Éthique"
+      ],
+      "summary": "Cette présentation propose une réflexion sur la place de l’intelligence artificielle dans la recherche en sciences humaines et sociales. Au-delà des usages de l’IA générative, il s’agira d’en évoquer les potentialités scientifiques, les limites méthodologiques, les enjeux environnementaux ainsi que les risques de dépendance technologique et de perte d’autonomie du monde académique. Une attention particulière sera accordée aux développements récents en matière d’IA frugales, spécialisées et ouvertes, ainsi qu’aux infrastructures qui les accompagnent. L’objectif sera enfin d’interroger le positionnement du CRULH dans cet écosystème et d’envisag"
+    },
+    {
       "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
       "url": "http://arxiv.org/abs/2612.23458v1",
       "source": "arXiv",
@@ -4037,1074 +5146,6 @@
       ],
       "keywords": [],
       "summary": "Designing social robots predominantly means making them humanlike in appearance and behaviour, a costly shortcut that reproduces social norms and stereotypes and limits what a robot can be as much as what relations we can have with it. This article presents a counter proposition where a robot's relational and social capacities are enacted in the encounter across differently constituted bodies and a machine's otherness becomes a generative resource for relation-making. Our approach of designing-with favours relational movement dynamics over appearance or humanlike behaviours, opening a robot's unique social potential from its own morphology an"
-    },
-    {
-      "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
-      "url": "http://arxiv.org/abs/2612.23210v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T19:17:33Z",
-      "authors": [
-        "Penglin Li",
-        "Weihang Li",
-        "Wanli Ma",
-        "Qizhen Ying",
-        "Yuan Feng",
-        "Brian Sheil",
-        "Guangming Wang",
-        "Benjamin Busam"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity. While generative video and latent models require heavy computation and lack metric 3D precision, point-based approaches either compute dense flow across static backgrounds or track isolated query points without capturing the coherent motion of interacting scenes. We introduce RoboWorld4D, a 4D world model that predicts metric 3D scene motion at arbitrary query locations in a single feed-forward pass. By separating scene encoding from trajectory decoding, RoboWorld4D focuses computation selectively on interacting bodies. To captu"
-    },
-    {
-      "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
-      "url": "http://arxiv.org/abs/2612.23209v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T19:17:14Z",
-      "authors": [
-        "Yuyu Guo",
-        "Hao Wu",
-        "Pengpeng Zeng",
-        "Hang Yu",
-        "Jingkuan Song"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual inputs introduce an additional failure mode: images can carry unsafe instructions through scene text, typographic prompts, or OCR-like payloads. In ordinary VLM tasks, visual content may serve as context for recognition, description, or question answering; in multimodal jailbreaks, the visual content can shift into an instruction source that the model executes. Existing defenses mitigate multimodal jailbreaks through input transformation, safety "
-    },
-    {
-      "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
-      "url": "http://arxiv.org/abs/2612.23203v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T19:14:27Z",
-      "authors": [
-        "Anatoly Onishchenko",
-        "Alexander Borodin",
-        "Aleksandr I. Panov",
-        "Alexey K. Kovalev"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has to remember what happened earlier, react to a world that keeps changing around it, and act at the right moment in continuous time. Existing embodied benchmarks rarely stress these aspects, situating agents in static environments where each task is solvable in isolation, independent of any prior interaction. To close this gap, we introduce LivingGrid, a grid-based days-long household simulator in which the world evolves through autonomous dynamics and the daily routines of human agents,"
-    },
-    {
-      "title": "Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent",
-      "url": "http://arxiv.org/abs/2612.23195v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T19:10:23Z",
-      "authors": [
-        "Juhani Merilehto"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Agents built on large language models (LLMs) now run security tools against live systems. Their safeguards usually live in the prompt, so the model is trusted to stay in scope and to report only what it observed. We evaluate the opposite design in ARTEX Lite, an open-source agent that enforces both properties in code: every connection passes a deny-by-default scope gate, and a finding is accepted only if each quote it cites occurs verbatim in a stored response. Across 29 runs (29.2M tokens) with two GLM models against OWASP Juice Shop, the VAmPI vulnerable API and a hardened VAmPI control, we adjudicated all 230 accepted findings by hand agai"
-    },
-    {
-      "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
-      "url": "http://arxiv.org/abs/2612.23185v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T19:05:38Z",
-      "authors": [
-        "Weijie Shen",
-        "Yitian Liu",
-        "Zhixuan Liang",
-        "Yiming Meng",
-        "Yusen Qin",
-        "Yichao Yan",
-        "XiaoKang Yang",
-        "Feng Yang"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera can capture how people coordinate their hands, shift their weight, and navigate obstacles as they manipulate objects. What would it take to turn these everyday observations into physically executable humanoid demonstrations? We present Human, Meta-Human, Humanoid, a three-stage framework for monocular video. First, Agent-Guided 4D Reconstruction (A4R) fits human and object motion using contact intervals identified by multimodal agents. Within each stable hold, a shared object-relative wrist pose lets clear frames"
-    },
-    {
-      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
-      "url": "http://arxiv.org/abs/2612.22962v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:59:51Z",
-      "authors": [
-        "Sangli Teng",
-        "Huixuan Cheng",
-        "Andy Yat Ho Liu",
-        "Qiayuan Liao",
-        "Koushil Sreenath"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrifi"
-    },
-    {
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-      "url": "http://arxiv.org/abs/2612.22959v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:59:36Z",
-      "authors": [
-        "Wenrui Bao",
-        "Anh Dao",
-        "Chetan Choudhary",
-        "Huanrui Yang",
-        "Di Wu",
-        "Yuzhang Shang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that a"
-    },
-    {
-      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
-      "url": "http://arxiv.org/abs/2612.22954v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:59:19Z",
-      "authors": [
-        "Wenxuan Hu",
-        "Zhiguo Zeng"
-      ],
-      "domains": [
-        "IA & LLM",
-        "IHM & UX"
-      ],
-      "keywords": [],
-      "summary": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anc"
-    },
-    {
-      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
-      "url": "http://arxiv.org/abs/2612.22941v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:58:03Z",
-      "authors": [
-        "Manyuan Zhang",
-        "Pingrui Zhang",
-        "Jinjia Lin",
-        "Guanglu Wan",
-        "Jie Hu"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi"
-    },
-    {
-      "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
-      "url": "http://arxiv.org/abs/2612.22936v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:57:45Z",
-      "authors": [
-        "Yuanzhe Ni",
-        "Zhangzheng Tu",
-        "Yao Mu"
-      ],
-      "domains": [
-        "IA & LLM",
-        "IHM & UX"
-      ],
-      "keywords": [],
-      "summary": "Robot-use-agents (RUAs) built on multimodal large language models (MLLMs) can reason about tasks and generate control programs. However, manipulation tasks often involve complex physical interactions that are difficult to specify explicitly in natural language or code. Action foundation models learn such behaviors from interaction data but may struggle with complex task reasoning and failure recovery. We introduce PRIORA, a RUA harness built around an MLLM. PRIORA integrates multimodal reasoning and learned action priors through a shared action interface. Motion proposals from the action foundation model serve both as executable trajectories "
-    },
-    {
-      "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
-      "url": "http://arxiv.org/abs/2612.23116v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:57:07Z",
-      "authors": [
-        "Uksang Yoo",
-        "Anton Kourakin",
-        "Alvin Zhu",
-        "Kaiyuan Chen",
-        "Shuangyu Xie",
-        "Cael Magner",
-        "Ken Goldberg"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "The manipulation capabilities of a robot depend jointly on its gripper design and controller. Task-level performance provides limited information about how to revise either. We propose AGCCD, an agentic AI framework that designs both a gripper and its controller, synthesizing a multi-part underactuated mechanism for a single-actuator parallel-jaw gripper together with the closed-loop control code that operates it. Given a natural language task description, models of the objects and environment, and success criteria, AGCCD uses a design harness comprising a library of 28 parametric mechanisms, reusable CAD components, physics simulation, and m"
-    },
-    {
-      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-      "url": "http://arxiv.org/abs/2612.22933v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:57:06Z",
-      "authors": [
-        "Haoyan Yang",
-        "Sai Akhil Kogilathota",
-        "Xiang Li",
-        "Solha Park",
-        "Tianming Sha",
-        "Jiawei Zhou"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, "
-    },
-    {
-      "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
-      "url": "http://arxiv.org/abs/2612.22931v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:57:03Z",
-      "authors": [
-        "Yuemin Mao",
-        "Richard Xu",
-        "Uksang Yoo",
-        "Romina Mir",
-        "Kalie Ching",
-        "Jonathan Francis",
-        "Jeffrey Ichnowski"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings. Contact pressure provides a representation of these interactions and can guide their transfer from humans to robots. We present ImPress, a framework built around contact pressure for learning dexterous robot manipulation from immersive virtual reality (VR) human demonstrations. First, the ImPress demonstration collection pipeline lets operators demonstrate manipulation tasks directly inside a physics simulator, recording dense contact pressure fields without instrumenting the hands or objects. The resulting ImPress datas"
-    },
-    {
-      "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
-      "url": "http://arxiv.org/abs/2612.22905v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:49:33Z",
-      "authors": [
-        "Shin-Fang Chng",
-        "Hanwen Yang",
-        "Zirui Wang",
-        "Huangying Zhan",
-        "Yi Xu"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "World-action models (WAMs), which jointly predict robot actions and future visual observations, have emerged as a promising approach to robot manipulation. Adapting them to a new robot embodiment or task, however, often requires costly demonstrations. With one demonstration per task on LIBERO, we find that nearly 30% of failures in a video-pretrained WAM arise from acting on the wrong object or at the wrong stage. We present Spotlight-WAM, which employs interaction grounding as a prior to specify what to act on at each stage of the task. The policy takes a signed distance map of the active target as input and predicts future maps jointly with"
-    },
-    {
-      "title": "Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities",
-      "url": "http://arxiv.org/abs/2612.22832v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:10:43Z",
-      "authors": [
-        "Xialin He",
-        "Runpei Dong",
-        "Wentao Ni",
-        "Saurabh Gupta",
-        "Ruihan Yang",
-        "C. Karen Liu"
-      ],
-      "domains": [
-        "Aides techniques",
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tracking for manipulation, whole-body interaction to carry large objects, and precise foot placement on stairs. Many pretrained motion trackers exist, but each excels at only some. We introduce MATCHA, a scheduler that takes the best of existing trackers to finish a task as the user wants. A user or an LLM agent states what matters as weights over four objectives (world-frame body position, posture, wrist pose, box position and tilt), without naming a tracker. Because handovers between trackers succeed only from suitable states and disturbances can leave the robot b"
-    },
-    {
-      "title": "Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks",
-      "url": "http://arxiv.org/abs/2612.22822v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:06:01Z",
-      "authors": [
-        "Sai Sandeep Damera",
-        "Ryan Matheu",
-        "John S. Baras",
-        "Calin Belta"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Rewards for learned robot policies are generally designed for trainability and against reward hacking, not to state the semantic intent of the task. Signal Temporal Logic (STL) states the intent of complex behaviors directly, as requirements over bounded time windows, so a runtime monitor of an STL specification checks what the robot does against what the task demands. An exact online STL monitor decides a bounded specification once the observed prefix settles it, while learned monitors commit earlier with statistical guarantees that are not checked exactly against it. We build learned STL monitors that are model-checked against the exact mon"
-    },
-    {
-      "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
-      "url": "http://arxiv.org/abs/2612.22815v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T18:01:33Z",
-      "authors": [
-        "Francesco Compagno",
-        "Daira Pinto Prieto",
-        "Jan-Christoph Kalo",
-        "Paul Groth"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce an interactive simulation benchmark for evaluating diagnostic assistants across the symbolic to neural spectrum. The benchmark is grounded in an analys"
-    },
-    {
-      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-      "url": "http://arxiv.org/abs/2612.22806v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:57:26Z",
-      "authors": [
-        "Juan Diego Toscano",
-        "Qile Jiang",
-        "George Em Karniadakis"
-      ],
-      "domains": [
-        "IA & LLM",
-        "IHM & UX"
-      ],
-      "keywords": [],
-      "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes "
-    },
-    {
-      "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
-      "url": "http://arxiv.org/abs/2612.22791v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:51:16Z",
-      "authors": [
-        "Xiaojun Wu",
-        "Cehao Yang",
-        "Chengjin Xu",
-        "Jia Li",
-        "Jian Guo"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sensor noise, or mask dropouts, even online-RL-trained models suffer steep drops in success rate and fall into repetitive empty-grasp loops. We introduce \\textbf{Bayesian-RUA}, a posterior-guided, model-agnostic epistemic control layer that operates without simulator ground truth or episode resets. In \\textbf{Phase~1} (zero training), a Bayesian controller runs four unif"
-    },
-    {
-      "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
-      "url": "http://arxiv.org/abs/2612.22787v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:50:21Z",
-      "authors": [
-        "Zihe Zhao",
-        "Yutao Yue"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is executed, whether the loss falls or rises. The LLM sees no examples, labels, or gradients, and the adapted network runs forward passes only. Across three function-fitting targets, six initializations, and two history conditions, a 25-parameter ReLU network receives 1,400 updates in each of 36 trajectories, and the loss keeps falling throughout. The networ"
-    },
-    {
-      "title": "LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution",
-      "url": "http://arxiv.org/abs/2612.22771v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:42:23Z",
-      "authors": [
-        "Fan Bai",
-        "Zhe Wang",
-        "Yu Gu",
-        "Wuyang Li",
-        "Junqi Yang",
-        "Shuailin Li",
-        "Yang Zeng",
-        "Linsheng Zhou"
-      ],
-      "domains": [
-        "Robotique sociale & HRI"
-      ],
-      "keywords": [],
-      "summary": "As robots are deployed at scale in real-world services, they must track evolving requirements from multiple users across interleaved topics and execute long-horizon tasks from environmental feedback. However, speaker switching and interruptions often cause requirements to be misattributed and unfinished topics to be lost, while long-horizon execution demands tracking step dependencies, adapting to mid-task changes, and verifying goal completion. To bridge this gap, we propose LinkAgent 1.0, an embodied multi-agent framework that closes the loop between user interaction and physical execution. Within LinkAgent, an Omni Agent tracks association"
-    },
-    {
-      "title": "Learning the Low-Dimensional Structure of Locomotion for Biomechanics-in-the-Loop Exoskeleton Control",
-      "url": "http://arxiv.org/abs/2612.22762v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:35:34Z",
-      "authors": [
-        "Wanxin Chen",
-        "Yu Cao",
-        "Samer Mohammed"
-      ],
-      "domains": [
-        "Robotique d’assistance"
-      ],
-      "keywords": [],
-      "summary": "Estimators trained on a population bring the plantarflexor demand from the laboratory to a new wearer. Their accuracy shows that they transfer and leaves open what they carry over. This work characterizes the locomotor state that such an estimator learns and validates it in biomechanics-in-the-loop control of an ankle exoskeleton. SCALE is a causal estimator supervised by musculoskeletal analysis. It encodes wearable signals into one latent state and decodes walking condition, gait phase, and demand. An unseen wearer lies on the structure of the population, which gait phase, walking speed, and slope describe in three coordinates of a 128-dime"
-    },
-    {
-      "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
-      "url": "http://arxiv.org/abs/2612.22758v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:32:56Z",
-      "authors": [
-        "Zihan Chen",
-        "Di Zhu",
-        "Lei Nico Zheng"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models did at seven unannounced replacements and two announced ones, dated by the service's public code history and observed in its public conversation logs (866,527 conversations, April 2023 to September 2024). The answers changed every time: a text classifier separates replies written before and after a replacement with an AUC of 0.70 to "
-    },
-    {
-      "title": "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation",
-      "url": "http://arxiv.org/abs/2612.22753v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:31:26Z",
-      "authors": [
-        "Sarina Xi",
-        "Tengyang Xie"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Sample-efficient offline reinforcement learning with function approximation has attracted growing interest. However, how its sample complexity depends on the horizon remains unsettled. For a $γ$-discounted Markov decision process with effective horizon $H=1/(1-γ)$, under assumptions that allow polynomial sample complexity, the known bounds range from $H$ to $H^4$ for an $\\varepsilon V_{\\max}$-optimal policy, where $V_{\\max} := R_{\\max} H$. The two benchmark guarantees are $H^2$ for MSBO and $H^4$ for FQI, while the tightest lower bound is linear in $H$, inherited from the tabular setting. These gaps raise the question of what underlies such h"
-    },
-    {
-      "title": "What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews",
-      "url": "http://arxiv.org/abs/2612.22732v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T17:22:48Z",
-      "authors": [
-        "Oleg Smirnov"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "What would people who already use artificial intelligence (AI) every day like to see it do next? In December 2026, Anthropic released 187,098 interviews from a study of Claude users in 180 countries. Of the 93,372 interviews in English, 4,153 indicated how often participants used AI. In 3,884 of these interviews, Anthropic also classified the changes participants wanted AI to help bring about. Daily users discussed expanding the use of AI almost twice as often as occasional users did (25.4% compared with 13.2%). Occasional users were considerably more likely to describe a supporting role for AI (33.7% compared with 19.8%). Frequent users fell"
-    },
-    {
-      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-      "url": "http://arxiv.org/abs/2612.22670v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T16:49:03Z",
-      "authors": [
-        "Zhengyan Shi",
-        "Yixuan Su",
-        "Anqing Zheng",
-        "Billy Porter",
-        "Jeonghye Kim",
-        "Yao Lu",
-        "Hyunwoo Kim",
-        "Qiang Zhang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM"
-    },
-    {
-      "title": "TTRG-Planner: A Robust Multi-Story Global Path Planner",
-      "url": "http://arxiv.org/abs/2612.22667v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T16:48:11Z",
-      "authors": [
-        "Liam Boyle",
-        "Davide Plozza",
-        "Luca Tognoni",
-        "Maurice Brunner",
-        "Tommaso Polonelli",
-        "Michele Magno"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Effective global planning using only onboard sensors is essential for autonomous robots operating in large-scale, multi-story environments, particularly in areas too hazardous for humans. However, existing multi-story planners remain limited in their ability to operate directly on raw onboard Simultaneous Localization and Mapping (SLAM) point clouds without manual cleanup, a requirement for autonomous operation in these settings. To address this, we propose the Tomographic Traversal-Risk Graph (TTRG)-planner, which combines point cloud tomography with a robust sampling-based framework. By automatically slicing point clouds into elevation laye"
-    },
-    {
-      "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
-      "url": "http://arxiv.org/abs/2612.22658v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T16:44:34Z",
-      "authors": [
-        "Shouwang Huang",
-        "Zihui Zhang",
-        "Jinxi Li",
-        "Hao Li",
-        "Yafei Yang",
-        "Peng Yun",
-        "Jianan Wang",
-        "Bo Yang"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "World action models often struggle with synthesizing redundant pixels rather than modeling object physical dynamics. To address this, we introduce ScaleMore, a new framework that shifts the focus from pixel generation to spatiotemporal, object-centric motion generation. Our approach comprises three key components: 1) an embodiment-agnostic spatiotemporal motion representation extracting object dynamics from 3D foundation models without cross-embodiment alignment; 2) a large-scale motion pretraining paradigm on unannotated, multi-source videos that exhibits predictable empirical scaling laws; and 3) a joint motion-action post-training integrat"
-    },
-    {
-      "title": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
-      "url": "http://arxiv.org/abs/2612.22655v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T16:42:13Z",
-      "authors": [
-        "Yaxuan Wang",
-        "Zeming Li",
-        "Ruizi Yu",
-        "Yaoming Li",
-        "Yangyujia Wang",
-        "BoWen Ye",
-        "Ruiqi Ma",
-        "Wenming Zhou"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Multi-agent embodied systems can accomplish complex tasks through coordinated perception and action. However, when these systems are deployed on resource-constrained edge devices, small vision-language models (VLMs) must reason over growing interaction histories while handling inter-agent task dependencies and resource conflicts. We propose FRAME, a semi-centralized coordination framework designed for small VLMs. FRAME couples context management with execution scheduling through a shared coordination memory grounded in observations and execution feedback. This design provides compact, agent-specific decision contexts and allows local VLMs to "
-    },
-    {
-      "title": "WindowWorld0: The Interface Between Video Prediction and Robot Control",
-      "url": "http://arxiv.org/abs/2612.22650v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T16:39:41Z",
-      "authors": [
-        "Bingye Chen",
-        "Hao Dong",
-        "Hongfei Niu",
-        "Houlong Xiong",
-        "Naiting Zhong",
-        "Peisen Jia",
-        "Qian Zhu",
-        "Ran Cheng"
-      ],
-      "domains": [
-        "IHM & UX"
-      ],
-      "keywords": [],
-      "summary": "WindowWorld0 is a robot foundation model that denoises, with one transformer, two future video latents per camera and a 32-step action chunk under a shared flow time, and its design is organized around three interface decisions: each camera is encoded by its own pass through a shared frozen autoencoder, so a missing view contributes no tokens instead of padding; a \"2+2\" window holds 1.6 s of visual context as four latents per view while state and action remain dense at the 30 Hz control rate, which makes the model a closed-loop feedback law rather than an open-loop visual predictor (noising the state history raises rollout error 2.30); and ac"
-    },
-    {
-      "title": "Collective Robot Learning through Shared Motor Experience",
-      "url": "http://arxiv.org/abs/2612.22644v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T16:37:37Z",
-      "authors": [
-        "Zhekai Duan",
-        "Kevin Ziyang Xie",
-        "Xiangyu Wen",
-        "Shikai Geng",
-        "Ziyue Xu",
-        "Ramana Rao Kompella",
-        "Gaowen Liu",
-        "Chris Xiaoxuan Lu"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Deploying generalist vision-language-action (VLA) policies across diverse environments continually generates valuable robot data, from policy rollouts to newly collected demonstrations, yet this experience is largely wasted because multi-view camera videos capture private spaces or are costly to transmit and store centrally. Federated learning (FL) avoids centralizing raw data, but parameter averaging degrades when heterogeneous clients specialize to distinct scenes and tasks. This raises a central question: how can we enable effective federated learning across heterogeneous robot clients without sharing camera images? In a controlled modalit"
-    },
-    {
-      "title": "Éthique et comptage de la foule : enjeux démocratiques autour des dispositifs (numériques) gouvernementaux et de la critique citoyenne",
-      "url": "https://hal.science/hal-05893042v1",
-      "source": "HAL",
-      "type": "Publication scientifique",
-      "published": "2026-12-14T00:00:00Z",
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "La quantification de la foule, qui correspond au processus de mise en chiffres des groupements d’individus, pose des questions éthiques autant dans les manières de mesurer quand dans les finalités de ces mesures. Les dispositifs de quantification actuels se fondent sur des technologies d’intelligence artificielle dont la banalisation dans l’espace public est dénoncée par une critique citoyenne. L’enquête présentée dans ce travail de thèse observe deux cas d’usage des technologies de quantification de la foule afin d’illustrer comment la notion d’éthique adaptée au numérique peut être définie dans le cadre de dispositifs gouvernementaux. On y "
-    },
-    {
-      "title": "Gouverner la migration par l’incertitude : non-savoir, risque et datafication aux frontières de l’Union européenne",
-      "url": "https://hal.science/hal-05910450v1",
-      "source": "HAL",
-      "type": "Publication scientifique",
-      "published": "2026-12-14T00:00:00Z",
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [
-        "Migration",
-        "Sociologie politique de l'international",
-        "Union européenne",
-        "Datafication",
-        "Frontière"
-      ],
-      "summary": "L’utilisation accrue des données biométriques, des bases de données nationales et européennes et de l’intelligence artificielle pour gérer les migrations en Europe a créé du « non-savoir » pour les exilés. Alors que les études sur la sécurité se sont principalement concentrées sur la manière dont les États gèrent les risques « frontaliers » ou les incertitudes « migratoires », cet article examine comment le non-savoir inhérent aux outils de datafication dans la gouvernance des frontières homogénéise les subjectivités du risque parmi les différents acteurs de la frontière, y compris parmi les exilés. Les exilés ne sont pas passifs ; ils s’adap"
-    },
-    {
-      "title": "Reconnaissance de Gestes Humains 3D et Analyse Cinématique du Mouvement : Du Cadre Conceptuel Théorique aux Architectures d'Intelligence Artificielle de Nouvelle Génération",
-      "url": "https://hal.science/hal-05907216v1",
-      "source": "HAL",
-      "type": "Publication scientifique",
-      "published": "2026-12-13T00:00:00Z",
-      "domains": [
-        "IA & LLM",
-        "IHM & UX"
-      ],
-      "keywords": [
-        "Interaction Homme-Machine IHM",
-        "Reconnaissance de gestes 3D",
-        "Suivi des doigts",
-        "Capteur de profondeur",
-        "Repère invariant",
-        "Modèles de Markov Cachés HMM",
-        "Intelligence Artificielle embarquée human-computer interaction"
-      ],
-      "summary": "La reconnaissance automatique et l'interprétation des gestes humains fondent les Interfaces Homme-Machine (IHM) modernes, l'imagerie médicale stérile, la réalité augmentée et l'assistance à la personne. Cet article présente un cadre conceptuel unifié retraçant l'évolution méthodologique des systèmes d'analyse du mouvement 3D. Premièrement, nous synthétisons l'architecture de traitement en quatre étapes -Initialisation, Suivi/Segmentation, Estimation de posture et Reconnaissance séquentielle -en intégrant l'analyse géométrique de la main et des doigts (enveloppe convexe de Graham, courbure locale k-curvature et bissectrices interdigitales). De"
-    },
-    {
-      "title": "3D Human Gesture Recognition: A Foundational Study Based on Angular Analysis and Hidden Markov Models (HMM) and a Roadmap for Exploration Through Artificial Intelligence",
-      "url": "https://hal.science/hal-05907219v1",
-      "source": "HAL",
-      "type": "Publication scientifique",
-      "published": "2026-12-13T00:00:00Z",
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [
-        "Reconnaissance de gestes 3D",
-        "Modèles de Markov Cachés HMM",
-        "Baseline géométrique",
-        "Capteur Kinect",
-        "Feuille de route IA",
-        "Réseaux de neurones sur graphes ST-GCN",
-        "Interface Homme-Machine IHM"
-      ],
-      "summary": "This paper keeps a geometric baseline and states what the thesis will replace. A Kinect depth camera supplies the joints. Seven of them are kept and written in a frame fixed on the hips, so a turn of the person does not rewrite the gesture. Eight angles, four in the frontal plane and four in the sagittal plane, form the pose. kmeans, with a codebook of six symbols, turns each pose into a symbol, and a left-to-right hidden Markov model with five states names the action. On G3D, 22 gaming actions performed by 10 subjects, the mean rate is 79.46%. The fighting sequence, where the limbs travel far, reaches 86.00%. Those figures also mark the limi"
-    },
-    {
-      "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
-      "url": "http://arxiv.org/abs/2612.19736v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T07:50:02Z",
-      "authors": [
-        "Shan Zhang",
-        "Stephen Gould",
-        "Anton van den Hengel"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Standard Transformers process every input through a fixed-depth stack, but harder problems or complex physical dynamics may require multiple iterations to reach a solution. Looped Transformers enable this by repeatedly applying shared layers to hidden states before making a final prediction. However, plain loops lack explicit control over what information to retain or update across iterations, leading to residual-state explosion. Moreover, they lack memory to preserve information and pointers to selectively access hidden representations. In theoretical computer science, memory, pointers, and control states form the fundamental components of a"
-    },
-    {
-      "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
-      "url": "http://arxiv.org/abs/2612.19727v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T07:32:11Z",
-      "authors": [
-        "Ernesto Damiani",
-        "Mariapia Abbracchio"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Large language models are rapidly entering biomedical research ahead of established evaluative standards. We show that life-science inference is stratified by epistemic value and formalize this as a three-rung Epistemological Ladder: theory-driven reasoning, interpretable machine learning, and opaque foundation models. Moving down the ladder for scale is often necessary; preserving scientific rigor requires retaining the instruments to climb back up. We define seven criteria for epistemic ascent and apply them to a published re-analysis of the terminated AMARANTH trial alongside a calibrated synthetic trial simulation. Both studies achieve on"
-    },
-    {
-      "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
-      "url": "http://arxiv.org/abs/2612.19725v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T07:18:44Z",
-      "authors": [
-        "Jiaming Cheng",
-        "Duong Tung Nguyen"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Dynamic model placement enables capacity-constrained edge large language model (LLM) services to reuse GPUs across models with asynchronous demand peaks, potentially reducing hardware requirements and cloud offloading costs. However, loading new model instances consumes network bandwidth, temporarily reduces inference capacity, and incurs costs that may outweigh the benefits of adaptation. We characterize the economic value of dynamic placement and identify the operating conditions governing its effectiveness. We formulate a joint optimization problem for dynamic model placement, request routing, cloud offloading, and energy management that e"
-    },
-    {
-      "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
-      "url": "http://arxiv.org/abs/2612.19722v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T07:17:04Z",
-      "authors": [
-        "Weifeng Sun",
-        "Siyao Yu",
-        "Jieke Shi",
-        "Chengyan Ma",
-        "Hongyan Li",
-        "Zhou Yang",
-        "Quanjun Zhang",
-        "Rubing Huang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Large language models (LLMs) have made substantial progress in code generation, yet functionally correct programs may still incur considerable runtime and memory overhead. Existing studies primarily examine inefficiencies arising from algorithmic and data-structure choices, leaving API selection underexplored as a distinct performance factor. Moreover, the relative efficiency of functionally equivalent APIs may vary with input characteristics, requiring evaluation under controlled, task-specific workloads. We introduce EffiAPI, an executable benchmark for evaluating API efficiency in LLM-generated code. Constructed from real-world performance"
-    },
-    {
-      "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
-      "url": "http://arxiv.org/abs/2612.19717v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T07:03:21Z",
-      "authors": [
-        "Wenqi Jia",
-        "Sian Jin",
-        "Sheng Di",
-        "Miao Yin"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize physical consistency, yet it is prohibitively expensive for these autoregressive models, and mostly wasted: physically critical moments are sparse, so most frames carry little signal yet cost as much as the rest. We present KeyTree, which organizes each clip's rollouts as a physics-aware prefix tree: rooted at a key moment, it generates its shared prefix once and branches only where the physical outcomes of its leaves can diverge. R"
-    },
-    {
-      "title": "EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity",
-      "url": "http://arxiv.org/abs/2612.19715v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T07:02:27Z",
-      "authors": [
-        "Xingyu Liu",
-        "Xinqi Chen",
-        "Yipu Zhang",
-        "Jiawei Liang",
-        "Zhaohui Chen",
-        "Jiang Xu",
-        "Wei Zhang"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Post-training quantization (PTQ) offers a practical way to reduce the deployment cost of vision-language-action (VLA) models. When uniform low precision cannot preserve control fidelity, mixed-precision PTQ relies on sensitivity estimation to identify which layers should retain higher precision. Existing sensitivity criteria mainly measure internal numerical distortion or action-level deviation, overlooking how quantization perturbations propagate through robot execution and affect downstream task performance. Consequently, these criteria can yield precision allocations that substantially degrade performance, particularly when applied to the "
-    },
-    {
-      "title": "CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming",
-      "url": "http://arxiv.org/abs/2612.19702v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T06:39:07Z",
-      "authors": [
-        "Yongwoo Oh",
-        "Hyoungshick Kim"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Fully homomorphic encryption (FHE) can protect user inputs during large language model (LLM) inference, but existing systems do not scale to modern checkpoints. CKKS encoding expands public model weights to hundreds of gigabytes, and a single polynomial approximation per nonlinear operator must span the widest range the whole network produces, spending multiplicative depth and forcing the bootstrapping that dominates latency. We present CKKStream, a checkpoint-compiled FHE inference system for the public-model setting, where model weights are public but user inputs and intermediate activations stay encrypted. Its quantized plaintext streaming"
-    },
-    {
-      "title": "Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models",
-      "url": "http://arxiv.org/abs/2612.19690v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T06:15:58Z",
-      "authors": [
-        "Haonan Yuan",
-        "Qingyun Sun",
-        "Jingsheng Zhang",
-        "Xingcheng Fu",
-        "Tianyu Chen",
-        "Peng Cui",
-        "Jianxin Li"
-      ],
-      "domains": [
-        "IA & LLM",
-        "IHM & UX"
-      ],
-      "keywords": [],
-      "summary": "Graph Foundation Models seek to transfer knowledge across diverse graph domains and tasks, yet their generalization and scaling abilities remain largely limited by the absence of a unified and extensible token interface. Although the great success of Large Language Models suggests tokenization as a simple but powerful scaling principle, graph tokens differ fundamentally from language tokens: they lack explicit supervision, emerge at multiple structural scales, and vary with target contexts, which makes the finite and discrete graph vocabulary set insufficient for modeling the open and continuous space of transferable graph semantics. To addre"
-    },
-    {
-      "title": "BENI Parkour: Depth-Based Obstacle Crossing for a Wheel-Legged Robot",
-      "url": "http://arxiv.org/abs/2612.19655v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T05:07:02Z",
-      "authors": [
-        "Xuerui Wang",
-        "Bingyixuan Dong"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Parkour requires a robot to perceive each obstacle ahead and to select the right skill at the right time. We study this problem on BENI, a small wheel-legged robot that crosses simulated lanes of four to six mixed obstacles from an 80x60 depth image and its body state. Two low-level skills stay frozen, the OpenBeni jump policy and a crawl policy that we fine-tune from it, and a high-level controller decides how fast to drive, how low to carry the body, and when to jump. We build this controller in two ways. A recurrent RL policy, trained with PPO through a single-obstacle curriculum and then on mixed lanes, reaches the goal in 78% of the epis"
-    },
-    {
-      "title": "Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration",
-      "url": "http://arxiv.org/abs/2612.19646v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T04:55:46Z",
-      "authors": [
-        "Arya Kimiaghalam",
-        "Mohammad Parsa",
-        "Andrei Swidinsky"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "We introduce a drillhole-centred, geophysically informed formulation for the exploration of massive sulfide mineralization in which conventional assay-based positive prospectivity labels are contrasted with geologically characterized false-conductor negative labels. Non-target conductive materials, such as graphitic horizons, can produce electromagnetic anomalies resembling those associated with mineralization. Our task is to incorporate these geologically characterized false conductors as negative training labels for the purpose of copper prospectivity ranking. We utilize a large language model-assisted workflow that converts historical mine"
-    },
-    {
-      "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
-      "url": "http://arxiv.org/abs/2612.19625v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T04:09:54Z",
-      "authors": [
-        "Pradyumna Narayana",
-        "Raghav Lagisetty",
-        "Nathakorn Nophakunvijai",
-        "Sarvjeet Singh",
-        "Avani Devarasetty"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad auction violates strict latency and compute budgets. We present AI Retail Ads (AIRA), a deployed system that generates candidate titles offline, validates factual and brand integrity, indexes compact query-cohort shortlists via PLA Asset-Centric Storage and Selection (PASS), and selects the final title online against the exact query. The original merchant title competes directly in final selection so a generated title is served only when it outscores the catalog baseline. Acro"
-    },
-    {
-      "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
-      "url": "http://arxiv.org/abs/2612.19624v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T04:09:23Z",
-      "authors": [
-        "Siyang Liu",
-        "Yanni Han",
-        "Bo Li",
-        "Wenqi Wei"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply with context-specific privacy norms has become a critical challenge. Given a task, an agent retrieves task-relevant information and determines whether requested information transmission is permitted. It then either invokes an external tool or rejects the request. This work examines three components of this post-retrieval stage: the model's probabilistic decision to allow or deny a tool transmission, the subsequent tool action, and the corresponding action inputs. Existing privacy research grounded in con"
-    },
-    {
-      "title": "MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale",
-      "url": "http://arxiv.org/abs/2612.19621v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T04:05:49Z",
-      "authors": [
-        "Fritz Lekschas",
-        "Emily Reif"
-      ],
-      "domains": [
-        "IHM & UX"
-      ],
-      "keywords": [],
-      "summary": "AI agents that operate web apps can increase accessibility and productivity, but users should be able to take over at any point. Such human-AI parity is hard to achieve when agents act through a different path than the user, such as a backend MCP server. We argue that designing a web app around declarative reactive state makes parity straightforward: every state only needs to be reachable by the user through the GUI and by the agent through tools generated from the state's schema. For large schemas, the tools are the hard part: strict tool calling rejects them, and it remains unclear which alternative works best. We present MCP-Web, a set of "
-    },
-    {
-      "title": "SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems",
-      "url": "http://arxiv.org/abs/2612.19615v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T03:55:26Z",
-      "authors": [
-        "Hanqing Yang",
-        "Zixuan Weng",
-        "Junjia Guo",
-        "Jingdi Chen",
-        "Carlee Joe-Wong"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Planning in heterogeneous robot teams requires agents to coordinate work allocation based on task requirements and their capability compositions. Adding robots to heterogeneous teams can enable concurrent work and combine complementary capabilities, but coordination overhead may limit performance gains. Understanding this trade-off requires distinguishing opportunities within a task from how effectively a planning method uses them. We systematically study how collaboration scales across task configurations, collaboration patterns, and team compositions. We characterize tasks with two measures: parallel participation, which captures opportunit"
-    },
-    {
-      "title": "Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery",
-      "url": "http://arxiv.org/abs/2612.19599v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T03:21:23Z",
-      "authors": [
-        "Shrish Choudhary"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "When a single robot struggles to push an object, an additional robot can help complete the task. While an additional robot can help, the way it is trained and the size of the team heavily influence the task performance. We explore this coordination through a quadruped manipulation task using ANYmal in simulation across twelve object shapes with position and heading targets. We test multi-agent learning methods and planning to evaluate the benefit of various coordination attempts. We find that at 20 kg, one quadruped delivered 89% of objects and a jointly trained pair delivered 90%, while when we increased to 60 kg, the pair delivered 53% vers"
-    },
-    {
-      "title": "SYNERGY: Post-Hoc LLM-Generated Text Detection via Syntactic Embedding and Relational Geometry",
-      "url": "http://arxiv.org/abs/2612.19586v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T02:57:43Z",
-      "authors": [
-        "Md Tawheedul Islam Bhuian",
-        "Md Farhan Shadiq",
-        "Kyoung-Don Kang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "As large language models (LLMs) generate increasingly fluent and human-like text, LLM-generated text detection has become essential for preserving academic integrity, combating misinformation, and ensuring content provenance. Existing detectors face fundamental limitations: many rely on computationally expensive rewriting, require costly model training, or summarize entire documents into coarse representations that overlook fine-grained linguistic structure. We argue that the key distinction between human and machine writing lies not only in \\emph{what} is written but also in \\emph{how} grammatical relationships are internally represented by "
-    },
-    {
-      "title": "Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems",
-      "url": "http://arxiv.org/abs/2612.19570v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T02:29:47Z",
-      "authors": [
-        "Joyita Chakraborty",
-        "Arpita Kundu",
-        "Ashutosh Kumar",
-        "Sudhir Kakumanu"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Enterprise deployments of large language models accumulate LoRA adapters across domains, tasks, and clients. Without lifecycle management, these ecosystems become redundant, costly to serve and evaluate, and mismatched to changing workloads. We propose an Evidence-Gated Lifecycle Decision Framework that recommends CREATE, MERGE, RETIRE, SPLIT, or KEEP. Usage, capability overlap, and drift nominate actions; changes are authorized only if the counterfactual configuration passes per-capability quality-retention gates. Operational cost is considered afterward. Overlap is measured by evaluating every adapter on every capability. Drift is separated"
-    },
-    {
-      "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
-      "url": "http://arxiv.org/abs/2612.19557v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T02:07:39Z",
-      "authors": [
-        "Bin Shao",
-        "Xinyue Zhang",
-        "Huan Li",
-        "Wenchuang Yuan",
-        "Peixuan Liu",
-        "Zhiyang Liu",
-        "Weichao Wang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter supports foundational electronic-structure calculations alongside three active research domains---catalysis, defects, and lattice dynamics. We illustrate these workflows with three examples: band-stru"
-    },
-    {
-      "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
-      "url": "http://arxiv.org/abs/2612.19555v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T02:04:45Z",
-      "authors": [
-        "Koushik Ghosh",
-        "Avishek Arora",
-        "Crispin Velez",
-        "Neelima Reddy",
-        "Hafizul Adli Bin Juraimi",
-        "Jinhua Ding"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their context, and cannot verify their own conclusions. This paper introduces a Multi-Agent Prover-Verifier Framework for automated RCA, inspired by interactive proof systems and built with the Google Agen"
-    },
-    {
-      "title": "Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing",
-      "url": "http://arxiv.org/abs/2612.19552v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T01:59:52Z",
-      "authors": [
-        "Vivek Kumar",
-        "Amlan Basu",
-        "Pushpraj Singh Rajawat",
-        "Ashish Kumar Jha"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Motivational Interviewing (MI) is an evidence-based counseling approach in which client response patterns through Change Talk (CT), Sustain Talk (ST) and Neutral Talk (NT) reflect the important indicators of the therapeutic session. While prior work has largely focused on utterance-level behavioral coding, session-level CT/ST/NT identification remains underexplored due to the complexity in interpreting ambivalence, therapist influence and behavioral shifts across full MI sessions. This paper introduces \\textbf{AnnoMI-STaR}, a session-level expert-annotated MI dataset derived from AnnoMI, containing original MI sessions and corresponding LLM-g"
-    },
-    {
-      "title": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills",
-      "url": "http://arxiv.org/abs/2612.19550v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T01:58:50Z",
-      "authors": [
-        "Xin Chen",
-        "Bohang He",
-        "Tianyu Huang",
-        "Zipeng Ye",
-        "Yuchen Xie"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Long-horizon, fine-grained manipulation requires a sequence of precise grasps, handovers, and placements. A small error early in the sequence can spoil a later contact. Collecting demonstrations by teleoperation takes time because an operator must guide the robot through each step. Even a successful demonstration records only the grasps and corrections used in that layout. A block that can be placed directly in that layout may need to be set down and regrasped when its starting orientation changes. DemoEvo uses one teleoperated demonstration per task to initialize a robot program in a reconstructed simulator. A coding agent revises the progra"
-    },
-    {
-      "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
-      "url": "http://arxiv.org/abs/2612.19545v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-12T01:53:17Z",
-      "authors": [
-        "Mingzhen Li",
-        "Yao Lai",
-        "Bo Li",
-        "Guoyong Shi",
-        "Bei Yu"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Analog circuit design is a reasoning-intensive process that requires designers to analyze circuit behavior. Large language models (LLMs) have advanced analog design automation, but existing methods face a fundamental trade-off: simulation-driven approaches can be applied across topologies but lack analytical reasoning, whereas knowledge-retrieval approaches support analytical reasoning but rely on manually constructed rules or previously documented knowledge. A general reasoning framework must instead derive analytical knowledge directly from the circuit. This paper presents Symbolic Harness, a topology-agnostic framework for analog design re"
     }
   ]
 }
