@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:22:28Z",
+  "updatedAt": "2026-12-19T12:46:11Z",
   "errors": [],
   "items": [
     {
@@ -1406,6 +1406,46 @@
       ],
       "keywords": [],
       "summary": "Reducing the number of electroencephalography (EEG) electrodes is attractive because it can simplify signal acquisition setup in brain-computer interface applications, but aggressive channel reduction can substantially reduce spatial information and limit the ability to capture time-varying EEG patterns associated with cognitive tasks such as inner speech. This study investigates a two-channel, subject-dependent framework for four-class inner-speech EEG classification using a time-frequency feature representation motivated by the inter-channel ratio principle of Time-frequency Ratio of Mixtures (TIFROM). Two EEG channels located over left fro"
+    },
+    {
+      "title": "EEG-Based Cognitive Overload-Driven Adaptive Training for Enhancing Performance Under Simulated High-Stress Space Operation Tasks.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42961015/",
+      "source": "International journal of neural systems",
+      "type": "Publication scientifique",
+      "published": "2027-01-01T00:00:00Z",
+      "domains": [
+        "Neurotechnologies"
+      ],
+      "keywords": [],
+      "summary": "Given the potential for highly complex and high-risk space operation tasks to induce cognitive overload in operators, effective training is crucial for maintaining mission performance and safety. Conventional adaptive training often struggles to balance task challenge while preventing overload. To address this limitation, this study proposes an EEG-based cognitive overload-driven adaptive training method that integrates hybrid feature selection, Normalized Fast Dynamic Time Warping (NFDTW)-based feature alignment and a shared knowledge layer to improve online cognitive overload detection under nonstationary conditions. A dual-factor task regu"
+    },
+    {
+      "title": "À l’université, apprendre à repérer les textes écrits par IA (et en faire un atout pour progresser en langues)",
+      "url": "https://hal.science/hal-05916769v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-18T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "IA",
+        "Apprentissage des L2",
+        "Production écrite"
+      ],
+      "summary": "À compter de décembre 2026, les contenus générés par intelligence artificielle doivent être identifiés par des filigranes numériques. Ce marquage peut-il aider les enseignants à repérer les usages problématiques dans les copies d’étudiants ? Repérer les tics d’écriture des IA ne serait-il pas plus porteur sur le plan pédagogique ?"
+    },
+    {
+      "title": "Le CSE face à l’intelligence artificielle : vers un renouvellement des prérogatives ?",
+      "url": "https://hal.science/hal-05915765v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-18T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [],
+      "summary": "Le déploiement des systèmes d’intelligence artificielle (SIA) dans l’entreprise met à l’épreuve les prérogatives du comité social et économique (CSE). Si le règlement européen sur l’intelligence artificielle (RIA) consacre une information des représentants des travailleurs préalable à la mise en service d’un SIA à haut risque, assortie d’exigences de transparence et de contrôle humain, il ne renforce pas leurs prérogatives à la hauteur de ce qui pouvait être escompté, le droit interne demeurant souvent plus exigeant en matière de consultation. Le contentieux naissant révèle ainsi la nécessité d’associer le CSE dès la phase expérimentale, de l"
     },
     {
       "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
@@ -5089,63 +5129,6 @@
       ],
       "keywords": [],
       "summary": "Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-call enforcement as a two-player safety game and learns intervention strategies through self-play and policy/value-guided Monte Carlo tree search. On AgentDojo with a live open-weight LLM agent, our shield reduces in-distribution attack success from 24.2% to 0.0%, with protect"
-    },
-    {
-      "title": "SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer",
-      "url": "http://arxiv.org/abs/2612.23281v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T20:17:47Z",
-      "authors": [
-        "Letian Ai",
-        "Chang Zhou",
-        "Yifan Wang",
-        "Samuel Wilcox",
-        "Aravindan Kolandaivelu",
-        "Junichi Tokuda",
-        "Yue Chen"
-      ],
-      "domains": [
-        "Recherche & technologies"
-      ],
-      "keywords": [],
-      "summary": "Continuum robots have demonstrated remarkable potential in minimally invasive surgery owing to their slender structures, mechanical compliance, and high dexterity. However, there is a lack of a framework that seamlessly integrates continuum robot visualization, control, and image guidance for efficient operations. This paper presents Slicer Continuum Robot (SlicerCR), an open-source architecture built on 3D Slicer for real-time continuum robot visualization by extending conventional Unified Robot Description Format (URDF) concept. The framework also supports dedicated communication for robot control as well as integration of sensor feedback v"
-    },
-    {
-      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
-      "url": "http://arxiv.org/abs/2612.23275v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T20:13:17Z",
-      "authors": [
-        "Eric Rudolph",
-        "Philipp Steigerwald",
-        "Jens Albrecht"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenario is critical because a simplification error can distort therapeutic meaning. We present a three-stage study (validate, diagnose, distill) of this setting and show that the simplifications that an LLM judge scores better often lose more meaning. Validate: against 1,465 human ratings, a pairwise LLM judge prompted with the domain's plain-language rules reaches the correlation of trained raters an"
-    },
-    {
-      "title": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping",
-      "url": "http://arxiv.org/abs/2612.23233v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T19:36:26Z",
-      "authors": [
-        "Petra Gemeinboeck",
-        "Audrey Rochette",
-        "Steph Hutchison",
-        "Kristina Mah",
-        "Rob Saunders"
-      ],
-      "domains": [
-        "Robotique sociale & HRI"
-      ],
-      "keywords": [],
-      "summary": "Designing social robots predominantly means making them humanlike in appearance and behaviour, a costly shortcut that reproduces social norms and stereotypes and limits what a robot can be as much as what relations we can have with it. This article presents a counter proposition where a robot's relational and social capacities are enacted in the encounter across differently constituted bodies and a machine's otherness becomes a generative resource for relation-making. Our approach of designing-with favours relational movement dynamics over appearance or humanlike behaviours, opening a robot's unique social potential from its own morphology an"
     }
   ]
 }
