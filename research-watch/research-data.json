@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:46:11Z",
+  "updatedAt": "2026-12-20T12:52:07Z",
   "errors": [],
   "items": [
     {
@@ -1418,6 +1418,42 @@
       ],
       "keywords": [],
       "summary": "Given the potential for highly complex and high-risk space operation tasks to induce cognitive overload in operators, effective training is crucial for maintaining mission performance and safety. Conventional adaptive training often struggles to balance task challenge while preventing overload. To address this limitation, this study proposes an EEG-based cognitive overload-driven adaptive training method that integrates hybrid feature selection, Normalized Fast Dynamic Time Warping (NFDTW)-based feature alignment and a shared knowledge layer to improve online cognitive overload detection under nonstationary conditions. A dual-factor task regu"
+    },
+    {
+      "title": "A protocol for stimulus presentation and EEG recording in an auditory ERP-based brain-computer interface using OpenBCI Cyton.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217411/",
+      "source": "MethodsX",
+      "type": "Publication scientifique",
+      "published": "2027-01-01T00:00:00Z",
+      "domains": [
+        "Neurotechnologies",
+        "IHM & UX"
+      ],
+      "keywords": [],
+      "summary": "Event-related potential (ERP) brain-computer interfaces (BCIs) give people with amyotrophic lateral sclerosis (ALS) a way to communicate, and low-cost electroencephalogram (EEG) devices can broaden access to them. Whether such a device works as an ERP-based BCI depends not only on the device itself but also on how the equipment and software around it are set up and used, and these settings are rarely reported. We describe the stimulus and recording chains of a low-cost auditory ERP-based BCI built on an OpenBCI Cyton board: audio, USB and radio settings, physical assembly, electrode application and impedance criteria, and deployment on three "
+    },
+    {
+      "title": "L’effet Chouville : le paradoxe de l’attractivité esthétique des productions générées par intelligence artificielle",
+      "url": "https://hal.science/hal-05916860v1",
+      "source": "HAL",
+      "type": "Publication scientifique",
+      "published": "2026-12-19T00:00:00Z",
+      "domains": [
+        "IA & LLM"
+      ],
+      "keywords": [
+        "Learning",
+        "Instructional design",
+        "Perceived authenticity",
+        "Cognitive fatigue",
+        "Aesthetic appeal",
+        "Generative artificial intelligence",
+        "Whoville effect",
+        "Intelligence artificielle générative",
+        "Attractivité esthétique",
+        "Lassitude cognitive"
+      ],
+      "summary": "Ce rapport intermédiaire de recherche interroge le paradoxe de l’attractivité esthétique des productions visuelles et audiovisuelles générées par intelligence artificielle. Les premiers résultats d’une enquête exploratoire auprès de 48 répondants mettent en évidence une forte homogénéisation perçue des productions (93,8 %), un sentiment de déjà-vu (95,8 %), une lassitude (66,7 %) et un manque d’authenticité perçue (74,5 %). L’analyse de ces premières tendances a fait émerger une proposition conceptuelle originale, nommée « effet Chouville », illustrée par trois références cinématographiques et audiovisuelles : Le Grinch (Howard, 2000), l’épis"
     },
     {
       "title": "À l’université, apprendre à repérer les textes écrits par IA (et en faire un atout pour progresser en langues)",
@@ -5088,47 +5124,6 @@
       ],
       "keywords": [],
       "summary": "Robotic manipulation needs low-latency perception that provides detailed object geometry for contact-rich tasks and collision fields for motion planning. We present SceneFields, which combines a unified perception network with a shared geometric map. A compact network with 12 million parameters, trained from scratch using commercially usable data, jointly estimates stereo depth, detects objects, and segments objects and the robot. These predictions are fused across views and time into a sparse, instance-labeled truncated signed distance field (TSDF). The shared map provides object point clouds for grasp generation and task-conditioned Euclide"
-    },
-    {
-      "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
-      "url": "http://arxiv.org/abs/2612.23378v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T22:12:16Z",
-      "authors": [
-        "Layla Payton",
-        "Manuel Sandoval",
-        "Sam Kramer",
-        "Juan Rosendo",
-        "Satyaki Sikdar",
-        "Yasin Silva",
-        "TaiNing Wang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Reliable cyberbullying analysis requires not only detecting harmful interactions but also identifying each participant's role. We evaluate large language models (LLMs) on these tasks by comparing model-generated annotations with human annotations of Instagram conversations under a multi-role classification scheme. Our accountability-oriented evaluation combines quantitative mismatch analysis, qualitative failure analysis, model-reported certainty, and prompting interventions. We organize recurrent errors into four mechanisms: pragmatic and social-meaning failure, surface-language interpretation failure, conversational and role-reasoning failu"
-    },
-    {
-      "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games",
-      "url": "http://arxiv.org/abs/2612.23339v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-14T21:23:07Z",
-      "authors": [
-        "Ruiyang Xu",
-        "Shimeng Dai",
-        "Xinyu Qiu",
-        "Chuhong Xu",
-        "Bo Su",
-        "Ziyao Chen"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-call enforcement as a two-player safety game and learns intervention strategies through self-play and policy/value-guided Monte Carlo tree search. On AgentDojo with a live open-weight LLM agent, our shield reduces in-distribution attack success from 24.2% to 0.0%, with protect"
     }
   ]
 }
