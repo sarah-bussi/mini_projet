@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:35:29Z",
+  "updatedAt": "2026-12-21T15:44:51Z",
   "errors": [],
   "items": [
     {
@@ -262,7 +262,7 @@
       "description": "Ameba Accessibility Guidelines",
       "language": "CSS",
       "stars": 84,
-      "updatedAt": "2026-12-18T00:41:01Z",
+      "updatedAt": "2026-12-21T04:11:02Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -647,8 +647,19 @@
       "description": "Web3 accessibility guidelines (W3AG): WCAG-style success criteria for crypto wallets, transaction signing and DeFi UIs, with React components and the w3ag-audit CLI that scans React and TypeScript code for a11y violations.",
       "language": "TypeScript",
       "stars": 26,
-      "updatedAt": "2026-12-14T06:11:36Z",
+      "updatedAt": "2026-12-21T13:51:51Z",
       "detectedAt": "2026-12-10T23:03:56Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "a11y-ally",
+      "fullName": "quittle/a11y-ally",
+      "url": "https://github.com/quittle/a11y-ally",
+      "description": "A collection of tools to aid developers observe, verify, and test the accessibility of Android applications.",
+      "language": "Kotlin",
+      "stars": 25,
+      "updatedAt": "2026-12-21T03:49:20Z",
+      "detectedAt": "2026-12-21T15:44:51Z",
       "source": "GitHub"
     },
     {
@@ -680,7 +691,7 @@
       "description": "Playwright, but built for AI agents: the browser API models already know, token-efficient a11y snapshots, and scroll-driven collection over the network. Zero-port CDP underneath.",
       "language": "TypeScript",
       "stars": 24,
-      "updatedAt": "2026-12-20T10:21:21Z",
+      "updatedAt": "2026-12-21T06:05:47Z",
       "detectedAt": "2026-10-27T12:24:01Z",
       "source": "GitHub"
     },
@@ -724,7 +735,7 @@
       "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
       "language": "PHP",
       "stars": 22,
-      "updatedAt": "2026-12-19T16:15:39Z",
+      "updatedAt": "2026-12-21T15:39:58Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -757,7 +768,7 @@
       "description": "Security and code-quality ESLint plugins — 495 rules across 31 plugins: 290 security rules mapped to CWE + OWASP, 107 quality, 98 React/a11y. ESLint 8.40/9/10 + Oxlint. The lint layer AI-generated code needs.",
       "language": "TypeScript",
       "stars": 21,
-      "updatedAt": "2026-12-17T04:39:26Z",
+      "updatedAt": "2026-12-21T15:38:03Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -779,7 +790,7 @@
       "description": "Design system built with A11Y in mind",
       "language": "TypeScript",
       "stars": 19,
-      "updatedAt": "2026-12-18T12:35:07Z",
+      "updatedAt": "2026-12-21T15:22:58Z",
       "detectedAt": "2026-09-25T11:58:03Z",
       "source": "GitHub"
     },
@@ -801,7 +812,7 @@
       "description": "android mcp server with shizuku & tailscale funnel (including automation)",
       "language": "Java",
       "stars": 17,
-      "updatedAt": "2026-12-20T12:03:49Z",
+      "updatedAt": "2026-12-21T15:07:12Z",
       "detectedAt": "2026-12-16T02:27:40Z",
       "source": "GitHub"
     },
@@ -1087,19 +1098,8 @@
       "description": "Accessibility checker that runs inside your web app in development. It outlines WCAG problems on the live page, keeps checking as you click and type, and gives coding agents the same findings from a CLI.",
       "language": "TypeScript",
       "stars": 5,
-      "updatedAt": "2026-12-17T17:00:03Z",
+      "updatedAt": "2026-12-20T17:51:38Z",
       "detectedAt": "2026-12-10T23:03:56Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "altscribe",
-      "fullName": "ahb-sjsu/altscribe",
-      "url": "https://github.com/ahb-sjsu/altscribe",
-      "description": "AI-powered WCAG 2.1 AA document accessibility checker and fixer, built on pandoc + Claude — designed for CSU faculty accessibility compliance",
-      "language": "Python",
-      "stars": 5,
-      "updatedAt": "2026-04-20T05:19:29Z",
-      "detectedAt": "2026-10-07T13:34:53Z",
       "source": "GitHub"
     }
   ]
