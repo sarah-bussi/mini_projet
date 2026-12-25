@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:03:08Z",
+  "updatedAt": "2026-12-25T14:00:08Z",
   "errors": [],
   "items": [
     {
@@ -174,7 +174,7 @@
       "description": "Virtual Screen Reader is a screen reader simulator for testing.",
       "language": "TypeScript",
       "stars": 162,
-      "updatedAt": "2026-12-24T09:33:15Z",
+      "updatedAt": "2026-12-25T13:33:33Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -251,7 +251,7 @@
       "description": "Ace by DAISY, an Accessibility Checker for EPUB",
       "language": "JavaScript",
       "stars": 102,
-      "updatedAt": "2026-12-24T00:17:51Z",
+      "updatedAt": "2026-12-25T01:44:05Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -328,7 +328,7 @@
       "description": "freee Accessibility Guidelines",
       "language": "Python",
       "stars": 71,
-      "updatedAt": "2026-11-09T09:58:39Z",
+      "updatedAt": "2026-12-25T03:22:08Z",
       "detectedAt": "2026-11-09T16:35:46Z",
       "source": "GitHub"
     },
@@ -504,7 +504,7 @@
       "description": "VRT + Semantic Verification Harness — Visual regression testing with a11y semantic verification, AI reasoning, and multi-step goal runner",
       "language": "TypeScript",
       "stars": 44,
-      "updatedAt": "2026-12-18T18:12:47Z",
+      "updatedAt": "2026-12-24T14:54:41Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -625,7 +625,7 @@
       "description": "A library for building language-specific, CodeMirror-friendly editors that are a11y-friendly.",
       "language": "TypeScript",
       "stars": 29,
-      "updatedAt": "2026-12-24T12:23:58Z",
+      "updatedAt": "2026-12-24T18:39:24Z",
       "detectedAt": "2026-10-30T13:08:46Z",
       "source": "GitHub"
     },
@@ -746,18 +746,7 @@
       "description": "Security and code-quality ESLint plugins — 495 rules across 31 plugins: 290 security rules mapped to CWE + OWASP, 107 quality, 98 React/a11y. ESLint 8.40/9/10 + Oxlint. The lint layer AI-generated code needs.",
       "language": "TypeScript",
       "stars": 22,
-      "updatedAt": "2026-12-24T13:59:37Z",
-      "detectedAt": "2026-09-05T10:43:01Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "accessibility-checker",
-      "fullName": "equalizedigital/accessibility-checker",
-      "url": "https://github.com/equalizedigital/accessibility-checker",
-      "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
-      "language": "PHP",
-      "stars": 22,
-      "updatedAt": "2026-12-24T12:14:36Z",
+      "updatedAt": "2026-12-25T13:40:10Z",
       "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
@@ -768,8 +757,19 @@
       "description": "Pulse Engine: the automated interaction-driven web accessibility engine that powers A11y Pulse.",
       "language": "TypeScript",
       "stars": 22,
-      "updatedAt": "2026-12-19T10:21:09Z",
+      "updatedAt": "2026-12-24T23:09:41Z",
       "detectedAt": "2026-09-25T11:58:03Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "accessibility-checker",
+      "fullName": "equalizedigital/accessibility-checker",
+      "url": "https://github.com/equalizedigital/accessibility-checker",
+      "description": "Real-time automated accessibility testing inside the WordPress editor to help you find and fix WCAG compliance issues before publishing.",
+      "language": "PHP",
+      "stars": 22,
+      "updatedAt": "2026-12-24T20:47:14Z",
+      "detectedAt": "2026-09-05T10:43:01Z",
       "source": "GitHub"
     },
     {
@@ -790,7 +790,7 @@
       "description": "android mcp server with shizuku & tailscale funnel (including automation)",
       "language": "Java",
       "stars": 20,
-      "updatedAt": "2026-12-24T08:08:06Z",
+      "updatedAt": "2026-12-25T13:16:57Z",
       "detectedAt": "2026-12-16T02:27:40Z",
       "source": "GitHub"
     },
@@ -993,13 +993,24 @@
       "source": "GitHub"
     },
     {
+      "name": "a11y-shiftleft-cli",
+      "fullName": "olboyarshinova/a11y-shiftleft-cli",
+      "url": "https://github.com/olboyarshinova/a11y-shiftleft-cli",
+      "description": "Accessibility checks for web apps, pull requests, visual reports, and CI workflows.",
+      "language": "TypeScript",
+      "stars": 10,
+      "updatedAt": "2026-12-25T10:26:50Z",
+      "detectedAt": "2026-12-25T14:00:08Z",
+      "source": "GitHub"
+    },
+    {
       "name": "tailwind-a11y",
       "fullName": "chamroro/tailwind-a11y",
       "url": "https://github.com/chamroro/tailwind-a11y",
       "description": "Static accessibility analysis for Tailwind CSS projects.",
       "language": "TypeScript",
       "stars": 10,
-      "updatedAt": "2026-12-22T09:46:52Z",
+      "updatedAt": "2026-12-24T17:19:26Z",
       "detectedAt": "2026-09-07T12:44:29Z",
       "source": "GitHub"
     },
@@ -1089,17 +1100,6 @@
       "stars": 6,
       "updatedAt": "2026-11-10T20:46:48Z",
       "detectedAt": "2026-09-05T10:43:01Z",
-      "source": "GitHub"
-    },
-    {
-      "name": "voiceover-testing-with-claude",
-      "fullName": "abbott567/voiceover-testing-with-claude",
-      "url": "https://github.com/abbott567/voiceover-testing-with-claude",
-      "description": "Automated screen reader testing with Claude Code, VoiceOver, AppleScript and Gherkin",
-      "language": "HTML",
-      "stars": 6,
-      "updatedAt": "2026-10-19T10:50:22Z",
-      "detectedAt": "2026-11-28T15:40:02Z",
       "source": "GitHub"
     }
   ]
