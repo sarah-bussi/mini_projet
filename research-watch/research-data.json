@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:58:28Z",
+  "updatedAt": "2026-12-28T17:15:09Z",
   "errors": [],
   "items": [
     {
@@ -1457,6 +1457,30 @@
       ],
       "keywords": [],
       "summary": "In the past 15-20 years, minimally invasive cardiac surgical (MICS) techniques have been increasingly adopted. These approaches have necessitated a concomitant advance in anesthetic management to facilitate these techniques and to provide patient care that ensures excellent outcomes. Anesthetic techniques for MICS integrate guidelines formulated by the enhanced recovery after surgery (ERAS) and enhanced recovery after cardiac surgery (ERAS-C) protocols. The combination of MICS and advanced anesthetic methods outlined in this review represents the future of cardiac surgery. MICS generally refers to procedures that eschew a full sternotomy. A m"
+    },
+    {
+      "title": "Pharmacokinetics, systemic toxicity, and acute behavioural effects of the phenethylamine derivative 25E-NBOH in rats.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43057423/",
+      "source": "Neuropharmacology",
+      "type": "Publication scientifique",
+      "published": "2027-01-01T00:00:00Z",
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "25E-NBOH (N-(2'-hydroxybenzyl)-4-ethyl-2,5-dimethoxyphenethylamine) is a potent 5-HT2A receptor agonist of the N-benzylphenethylamine (NBOH) family that has recently emerged on the recreational drug market. Despite a documented case of severe human intoxication and the known lethality of closely related NBOMe analogues, an integrated preclinical profile of 25E-NBOH remains lacking. We therefore investigated its pharmacokinetics, systemic toxicity, neuronal cytotoxicity and behavioural effects in rats. In male Wistar rats, serum and brain levels of 25E-NBOH and phase-I metabolites were quantified by LC-MS/MS over 24 h (5 mg/kg, s.c.). Acute to"
+    },
+    {
+      "title": "Robotic sensing-sampling and privileged-information learning for high-frequency surrogate reconstruction of dissolved PAHs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118882/",
+      "source": "Water research",
+      "type": "Publication scientifique",
+      "published": "2027-01-01T00:00:00Z",
+      "domains": [
+        "Recherche & technologies"
+      ],
+      "keywords": [],
+      "summary": "Polycyclic aromatic hydrocarbons (PAHs) can vary rapidly in estuarine and coastal waters in response to runoff, spills and shipping activities, yet conventional monitoring relies on spatially sparse grab sampling followed by time-consuming laboratory analysis. Water-quality sensing and contaminant sampling are usually separate operations, so time- and location-matched data for model development are scarce. Here we developed an integrated robotic sensing-sampling platform that combines a robotic underwater vehicle, a YSI EXO2 multiparameter sonde and an onboard multichannel sampler for georeferenced near-surface sensing and, at fixed stations,"
     },
     {
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
@@ -5117,45 +5141,6 @@
       ],
       "keywords": [],
       "summary": "Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric failures, such as depth smearing and entity duplications, compromising map reliability under non-ideal conditions. To address these limitations, we present Semantic Topological Object Retrieval and Mapping (STORM), a novel viewpoint-centric paradigm th"
-    },
-    {
-      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
-      "url": "http://arxiv.org/abs/2612.35217v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-21T16:59:23Z",
-      "authors": [
-        "Tuğçe Nur Pekçetin",
-        "Michael F. Xu",
-        "Bilge Mutlu"
-      ],
-      "domains": [
-        "Robotique sociale & HRI"
-      ],
-      "keywords": [],
-      "summary": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week deployment, eight teams conducted 78 annotated adversarial trials across three embodiments: a desktop robot, a wheeled assistant, and a mobile manipulator. Testers elicited constraint violations in 70.5% (55/78) of trials, spanning task integrity, autho"
-    },
-    {
-      "title": "HoloAgent-1 Technical Report",
-      "url": "http://arxiv.org/abs/2612.35204v1",
-      "source": "arXiv",
-      "type": "Preprint",
-      "published": "2026-12-21T16:55:55Z",
-      "authors": [
-        "Xiaolin Zhou",
-        "Tingyang Xiao",
-        "Pengna Li",
-        "Jialiang Han",
-        "Boyang Yu",
-        "Zhijie Ni",
-        "Liu Liu",
-        "Yucheng Wang"
-      ],
-      "domains": [
-        "IA & LLM"
-      ],
-      "keywords": [],
-      "summary": "HoloAgent-0 demonstrated how large language models can orchestrate expert skills and learned policies for long-horizon robotic tasks. However, the model focused on initial planning, leaving most subsequent decisions to predefined workflows. We introduce HoloAgent-1, a unified Robot-Use Agent (RUA) framework for navigation and manipulation. Throughout execution, the model uses observations, tool feedback, and task memory to decide whether to advance to the next subtask, recover from failure, or replan. In heterogeneous teams, a main agent assigns subtasks according to robot capabilities and task dependencies, while robot subagents manage local"
     }
   ]
 }
